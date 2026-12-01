@@ -1,5 +1,51 @@
 [
   {
+    "id": 3008,
+    "name": "Nồi gang tròn Moos ND143 20cm núm vàng đồng 3 màu",
+    "slug": "noi-gang-moos-nd143-20cm",
+    "sku": "ND143",
+    "brand_names": [
+      "Moos"
+    ],
+    "categories": [
+      {
+        "id": 42,
+        "name": "Bếp thông minh & dụng cụ nấu ăn",
+        "slug": "do-dung-nha-bep"
+      },
+      {
+        "id": 173,
+        "name": "Nồi gang tráng men",
+        "slug": "noi-gang-trang-men"
+      }
+    ],
+    "prices": {
+      "price": "990000",
+      "regular_price": "990000"
+    },
+    "on_sale": false,
+    "image": "/assets/images/products/noi-gang-moos-nd143-20cm/01.jpg",
+    "sizes": [
+      {
+        "name": "Đỏ đô",
+        "price": "990000",
+        "regular_price": "990000"
+      },
+      {
+        "name": "Xanh rêu",
+        "price": "990000",
+        "regular_price": "990000"
+      },
+      {
+        "name": "Hồng baby",
+        "price": "990000",
+        "regular_price": "990000"
+      }
+    ],
+    "in_stock": true,
+    "updated_at": "2026-12-01T06:34:20.113Z"
+  },
+  {
     "id": 3007,
     "name": "Nồi gang đúc Moos ND142 24cm 3,7 lít 4 màu",
     "slug": "noi-gang-moos-nd142-24cm-limited",
