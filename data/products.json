@@ -1,5 +1,56 @@
 [
   {
+    "id": 3009,
+    "name": "Nồi gang dáng Marmite Moos 20cm và 26cm lòng bầu sâu",
+    "slug": "noi-gang-marmite-moos-20cm-26cm",
+    "sku": "ND101-ND141",
+    "brand_names": [
+      "Moos"
+    ],
+    "categories": [
+      {
+        "id": 42,
+        "name": "Bếp thông minh & dụng cụ nấu ăn",
+        "slug": "do-dung-nha-bep"
+      },
+      {
+        "id": 173,
+        "name": "Nồi gang tráng men",
+        "slug": "noi-gang-trang-men"
+      }
+    ],
+    "prices": {
+      "price": "990000",
+      "regular_price": "990000"
+    },
+    "on_sale": false,
+    "image": "/assets/images/products/noi-gang-marmite-moos-20cm-26cm/01.jpg",
+    "sizes": [
+      {
+        "name": "20cm (2L) - Xanh rêu",
+        "price": "990000",
+        "regular_price": "990000"
+      },
+      {
+        "name": "20cm (2L) - Đỏ mận",
+        "price": "990000",
+        "regular_price": "990000"
+      },
+      {
+        "name": "20cm (2L) - Hồng baby",
+        "price": "990000",
+        "regular_price": "990000"
+      },
+      {
+        "name": "26cm (4L) - Xanh rêu",
+        "price": "1390000",
+        "regular_price": "1390000"
+      }
+    ],
+    "in_stock": true,
+    "updated_at": "2026-12-03T02:38:09.234Z"
+  },
+  {
     "id": 3008,
     "name": "Nồi gang tròn Moos ND143 20cm núm vàng đồng 3 màu",
     "slug": "noi-gang-moos-nd143-20cm",
