@@ -2443,7 +2443,7 @@
   },
   {
     "id": 2931,
-    "name": "Chảo Tefal Ultimate – Cao Cấp Made in France",
+    "name": "Chảo chiên chống dính Tefal Ultimate 20–28cm sản xuất tại Pháp",
     "slug": "chao-tefal-ultimate-cao-cap-made-in-france",
     "sku": "G2680622",
     "brand_names": [
@@ -2457,35 +2457,35 @@
       }
     ],
     "prices": {
-      "price": "850000",
+      "price": "790000",
       "regular_price": "790000"
     },
     "on_sale": false,
-    "image": "/assets/images/products/chao-tefal-ultimate-cao-cap-made-in-france/01.jpg",
+    "image": "/assets/images/products/chao-tefal-ultimate-cao-cap-made-in-france/06.jpg",
     "sizes": [
       {
-        "name": "20cm (CM110)",
-        "price": "850000",
+        "name": "20 cm",
+        "price": "790000",
         "regular_price": "790000"
       },
       {
-        "name": "24cm (CM111)",
+        "name": "24 cm",
         "price": "890000",
         "regular_price": "890000"
       },
       {
-        "name": "26cm (CM112)",
+        "name": "26 cm",
         "price": "950000",
         "regular_price": "950000"
       },
       {
-        "name": "28cm (CM113)",
+        "name": "28 cm",
         "price": "980000",
         "regular_price": "980000"
       }
     ],
     "in_stock": true,
-    "updated_at": "2026-11-16T03:50:08.105Z"
+    "updated_at": "2026-12-07T02:18:07.851Z"
   },
   {
     "id": 2928,
