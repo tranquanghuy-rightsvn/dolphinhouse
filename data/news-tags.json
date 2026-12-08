@@ -118,5 +118,13 @@
   {
     "name": "mon-ngon-tu-noi-gang",
     "slug": "mon-ngon-tu-noi-gang"
+  },
+  {
+    "name": "tim hieu noi gang",
+    "slug": "tim-hieu-noi-gang"
+  },
+  {
+    "name": "vat lieu gang duc",
+    "slug": "vat-lieu-gang-duc"
   }
 ]
