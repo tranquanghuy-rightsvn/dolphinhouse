@@ -1,5 +1,22 @@
 [
   {
+    "slug": "noi-gang-la-gi",
+    "title": "Nồi gang là gì?",
+    "date": "2026-12-08",
+    "views": 0,
+    "excerpt": "Nồi gang là dụng cụ nấu đúc nguyên khối từ hợp kim gang xám (sắt, 2–4% carbon và 1–3% silic) nấu chảy ở nhiệt độ cao trong khuôn cát dùng một lần. Tìm hiểu trọn vẹn lịch sử, cơ chế truyền nhiệt, phân loại khái quát cùng ưu nhược điểm đặc trưng của nồi gang.",
+    "heroImg": "/assets/images/blog/noi-gang-la-gi/01.jpg",
+    "categories": [
+      "kinh-nghiem-chon-do-gia-dung"
+    ],
+    "tags": [
+      "noi-gang",
+      "tim-hieu-noi-gang",
+      "vat-lieu-gang-duc"
+    ],
+    "updated_at": "2026-12-08T10:00:01.305Z"
+  },
+  {
     "slug": "tai-sao-dung-may-bat-muoi-khong-hieu-qua-cach-dat-chuan",
     "title": "Vì sao dùng máy bắt muỗi vẫn bị đốt?",
     "date": "2026-11-09",
