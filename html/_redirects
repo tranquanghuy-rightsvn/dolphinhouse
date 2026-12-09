@@ -2,3 +2,7 @@
 # One line per redirect, added in batches when the site owner sends the list
 # (discontinued products, merged posts, duplicate brands). Keep the old path
 # out of sitemap.xml once its page is gone.
+
+# 2026-12-08: post merged into /noi-gang-la-gi/ and deleted in the CMS.
+/noi-gang-la-gi-noi-gang-co-dung-duoc-cho-bep-tu/ /noi-gang-la-gi/ 301
+/noi-gang-la-gi-noi-gang-co-dung-duoc-cho-bep-tu /noi-gang-la-gi/ 301
