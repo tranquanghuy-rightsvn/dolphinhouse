@@ -52,7 +52,7 @@
     }
   ],
   "sizes": [],
-  "in_stock": true,
+  "in_stock": false,
   "brand_names": [
     "Bohemia"
   ],
@@ -71,5 +71,5 @@
       }
     ]
   },
-  "updated_at": "2026-11-28T09:23:04.272Z"
+  "updated_at": "2026-12-15T06:29:13.011Z"
 }
