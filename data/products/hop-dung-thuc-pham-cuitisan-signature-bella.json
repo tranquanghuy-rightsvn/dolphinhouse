@@ -48,10 +48,10 @@
       "regular_price": "500000"
     }
   ],
-  "in_stock": true,
+  "in_stock": false,
   "brand_names": [
     "Cuitisan"
   ],
   "smart": null,
-  "updated_at": "2026-11-16T04:16:52.577Z"
+  "updated_at": "2026-12-15T06:28:36.416Z"
 }
