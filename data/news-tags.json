@@ -138,5 +138,29 @@
   {
     "name": "do gia dung thong minh",
     "slug": "do-gia-dung-thong-minh"
+  },
+  {
+    "name": "máy sưởi nhà tắm",
+    "slug": "may-suoi-nha-tam"
+  },
+  {
+    "name": "đèn sưởi nhà tắm",
+    "slug": "den-suoi-nha-tam"
+  },
+  {
+    "name": "quạt sưởi treo tường",
+    "slug": "quat-suoi-treo-tuong"
+  },
+  {
+    "name": "chỉ số ip",
+    "slug": "chi-so-ip"
+  },
+  {
+    "name": "aptomat chống giật",
+    "slug": "aptomat-chong-giat"
+  },
+  {
+    "name": "an toàn điện phòng tắm",
+    "slug": "an-toan-dien-phong-tam"
   }
 ]
