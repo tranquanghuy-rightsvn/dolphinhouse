@@ -1,5 +1,46 @@
 [
   {
+    "id": 3010,
+    "name": "Máy hút ẩm Robitek DH25 25L phòng 60m2, bản 2in1 lọc khí",
+    "slug": "may-hut-am-robitek-dh25",
+    "sku": "DH25",
+    "brand_names": [
+      "Robitek"
+    ],
+    "categories": [
+      {
+        "id": 8,
+        "name": "Điện gia dụng",
+        "slug": "dien-gia-dung"
+      },
+      {
+        "id": 51,
+        "name": "Thiết bị gia dụng thông minh",
+        "slug": "san-pham-thong-minh"
+      }
+    ],
+    "prices": {
+      "price": "4990000",
+      "regular_price": "4990000"
+    },
+    "on_sale": false,
+    "image": "/assets/images/products/may-hut-am-robitek-dh25/01.jpg",
+    "sizes": [
+      {
+        "name": "DH25 Hút ẩm tiêu chuẩn",
+        "price": "4990000",
+        "regular_price": "4990000"
+      },
+      {
+        "name": "DH25 2in1 Hút ẩm + Lọc không khí",
+        "price": "5490000",
+        "regular_price": "5490000"
+      }
+    ],
+    "in_stock": true,
+    "updated_at": "2026-12-18T07:06:24.594Z"
+  },
+  {
     "id": 3009,
     "name": "Nồi gang dáng Marmite Moos 20cm và 26cm lòng bầu sâu",
     "slug": "noi-gang-marmite-moos-20cm-26cm",
