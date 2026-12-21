@@ -2498,35 +2498,35 @@
       }
     ],
     "prices": {
-      "price": "790000",
-      "regular_price": "790000"
+      "price": "780000",
+      "regular_price": "780000"
     },
     "on_sale": false,
     "image": "/assets/images/products/chao-tefal-ultimate-cao-cap-made-in-france/06.jpg",
     "sizes": [
       {
         "name": "20 cm",
-        "price": "790000",
-        "regular_price": "790000"
+        "price": "780000",
+        "regular_price": "780000"
       },
       {
         "name": "24 cm",
-        "price": "890000",
-        "regular_price": "890000"
+        "price": "880000",
+        "regular_price": "880000"
       },
       {
         "name": "26 cm",
-        "price": "950000",
-        "regular_price": "950000"
+        "price": "940000",
+        "regular_price": "940000"
       },
       {
         "name": "28 cm",
-        "price": "980000",
-        "regular_price": "980000"
+        "price": "970000",
+        "regular_price": "970000"
       }
     ],
     "in_stock": true,
-    "updated_at": "2026-12-07T02:18:16.018Z"
+    "updated_at": "2026-12-21T06:35:54.324Z"
   },
   {
     "id": 2928,
