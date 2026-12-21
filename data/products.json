@@ -61,35 +61,35 @@
       }
     ],
     "prices": {
-      "price": "990000",
-      "regular_price": "990000"
+      "price": "980000",
+      "regular_price": "980000"
     },
     "on_sale": false,
     "image": "/assets/images/products/noi-gang-marmite-moos-20cm-26cm/01.jpg",
     "sizes": [
       {
         "name": "20cm (2L) - Xanh rêu",
-        "price": "990000",
-        "regular_price": "990000"
+        "price": "980000",
+        "regular_price": "980000"
       },
       {
         "name": "20cm (2L) - Đỏ mận",
-        "price": "990000",
-        "regular_price": "990000"
+        "price": "980000",
+        "regular_price": "980000"
       },
       {
         "name": "20cm (2L) - Hồng baby",
-        "price": "990000",
-        "regular_price": "990000"
+        "price": "980000",
+        "regular_price": "980000"
       },
       {
         "name": "26cm (4L) - Xanh rêu",
-        "price": "1390000",
-        "regular_price": "1390000"
+        "price": "1370000",
+        "regular_price": "1370000"
       }
     ],
     "in_stock": true,
-    "updated_at": "2026-12-03T02:38:16.973Z"
+    "updated_at": "2026-12-21T06:24:38.995Z"
   },
   {
     "id": 3008,
