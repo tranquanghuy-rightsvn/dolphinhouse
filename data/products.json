@@ -1,5 +1,35 @@
 [
   {
+    "id": 3011,
+    "name": "Nồi cơm điện lòng inox 304 Robitek Vita Rice RC12 1,2L",
+    "slug": "noi-com-dien-robitek-vita-rice-rc12",
+    "sku": "RC12",
+    "brand_names": [
+      "Robitek"
+    ],
+    "categories": [
+      {
+        "id": 8,
+        "name": "Điện gia dụng",
+        "slug": "dien-gia-dung"
+      },
+      {
+        "id": 42,
+        "name": "Bếp thông minh & dụng cụ nấu ăn",
+        "slug": "do-dung-nha-bep"
+      }
+    ],
+    "prices": {
+      "price": "1623000",
+      "regular_price": "1623000"
+    },
+    "on_sale": false,
+    "image": "/assets/images/products/noi-com-dien-robitek-vita-rice-rc12/01.jpg",
+    "sizes": [],
+    "in_stock": true,
+    "updated_at": "2026-12-21T07:34:25.437Z"
+  },
+  {
     "id": 3010,
     "name": "Máy hút ẩm Robitek DH25 25L phòng 60m2, bản 2in1 lọc khí",
     "slug": "may-hut-am-robitek-dh25",
