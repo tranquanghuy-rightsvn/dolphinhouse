@@ -209,35 +209,35 @@
       }
     ],
     "prices": {
-      "price": "950000",
-      "regular_price": "950000"
+      "price": "940000",
+      "regular_price": "940000"
     },
     "on_sale": false,
     "image": "/assets/images/products/noi-gang-bi-moos-mini-16cm/01.jpg",
     "sizes": [
       {
         "name": "Đỏ mận",
-        "price": "950000",
-        "regular_price": "950000"
+        "price": "940000",
+        "regular_price": "940000"
       },
       {
         "name": "Đỏ tươi",
-        "price": "950000",
-        "regular_price": "950000"
+        "price": "940000",
+        "regular_price": "940000"
       },
       {
         "name": "Xanh lá",
-        "price": "950000",
-        "regular_price": "950000"
+        "price": "940000",
+        "regular_price": "940000"
       },
       {
         "name": "Trắng",
-        "price": "950000",
-        "regular_price": "950000"
+        "price": "940000",
+        "regular_price": "940000"
       }
     ],
     "in_stock": true,
-    "updated_at": "2026-11-23T06:59:53.929Z"
+    "updated_at": "2026-12-21T06:25:09.645Z"
   },
   {
     "id": 3005,
