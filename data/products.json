@@ -112,30 +112,30 @@
       }
     ],
     "prices": {
-      "price": "990000",
-      "regular_price": "990000"
+      "price": "980000",
+      "regular_price": "980000"
     },
     "on_sale": false,
     "image": "/assets/images/products/noi-gang-moos-nd143-20cm/01.jpg",
     "sizes": [
       {
         "name": "Đỏ đô",
-        "price": "990000",
-        "regular_price": "990000"
+        "price": "980000",
+        "regular_price": "980000"
       },
       {
         "name": "Xanh rêu",
-        "price": "990000",
-        "regular_price": "990000"
+        "price": "980000",
+        "regular_price": "980000"
       },
       {
         "name": "Hồng baby",
-        "price": "990000",
-        "regular_price": "990000"
+        "price": "980000",
+        "regular_price": "980000"
       }
     ],
     "in_stock": true,
-    "updated_at": "2026-12-01T06:34:28.757Z"
+    "updated_at": "2026-12-21T06:24:49.452Z"
   },
   {
     "id": 3007,
