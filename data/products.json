@@ -928,25 +928,25 @@
       }
     ],
     "prices": {
-      "price": "1150000",
-      "regular_price": "1150000"
+      "price": "1130000",
+      "regular_price": "1130000"
     },
     "on_sale": false,
     "image": "/assets/images/products/may-xay-da-nang-silvercrest-500w/01.jpg",
     "sizes": [
       {
         "name": "Bạc",
-        "price": "1150000",
-        "regular_price": "1150000"
+        "price": "1130000",
+        "regular_price": "1130000"
       },
       {
         "name": "Đen",
-        "price": "1150000",
-        "regular_price": "1150000"
+        "price": "1130000",
+        "regular_price": "1130000"
       }
     ],
     "in_stock": true,
-    "updated_at": "2026-11-16T03:34:43.303Z"
+    "updated_at": "2026-12-21T06:28:14.685Z"
   },
   {
     "id": 2983,
