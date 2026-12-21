@@ -296,25 +296,25 @@
       }
     ],
     "prices": {
-      "price": "350000",
-      "regular_price": "350000"
+      "price": "340000",
+      "regular_price": "340000"
     },
     "on_sale": false,
     "image": "/assets/images/products/bo-10-doi-dua-inox-316-gume-gm-d1882/08.jpg",
     "sizes": [
       {
         "name": "Gold (DD178)",
-        "price": "350000",
-        "regular_price": "350000"
+        "price": "340000",
+        "regular_price": "340000"
       },
       {
         "name": "Silver (DD179)",
-        "price": "250000",
-        "regular_price": "250000"
+        "price": "240000",
+        "regular_price": "240000"
       }
     ],
     "in_stock": true,
-    "updated_at": "2026-11-23T04:19:17.662Z"
+    "updated_at": "2026-12-21T06:25:27.273Z"
   },
   {
     "id": 3003,
