@@ -2062,25 +2062,25 @@
       }
     ],
     "prices": {
-      "price": "650000",
-      "regular_price": "650000"
+      "price": "640000",
+      "regular_price": "640000"
     },
     "on_sale": false,
     "image": "/assets/images/products/cap-long-u-chao-da-nang-oyatton-o525-1700ml/06.jpg",
     "sizes": [
       {
         "name": "Xanh lá",
-        "price": "650000",
-        "regular_price": "650000"
+        "price": "640000",
+        "regular_price": "640000"
       },
       {
         "name": "Hồng",
-        "price": "650000",
-        "regular_price": "650000"
+        "price": "640000",
+        "regular_price": "640000"
       }
     ],
     "in_stock": true,
-    "updated_at": "2026-11-16T03:37:24.881Z"
+    "updated_at": "2026-12-21T06:33:49.394Z"
   },
   {
     "id": 2945,
