@@ -3934,14 +3934,14 @@
       }
     ],
     "prices": {
-      "price": "1990000",
-      "regular_price": "1990000"
+      "price": "1970000",
+      "regular_price": "1970000"
     },
     "on_sale": false,
     "image": "/assets/images/products/bo-dao-la-cote-6-mon-01-600x800-1.jpg",
     "sizes": [],
     "in_stock": false,
-    "updated_at": "2026-11-16T03:41:41.464Z"
+    "updated_at": "2026-12-21T06:43:36.847Z"
   },
   {
     "id": 2443,
