@@ -402,30 +402,30 @@
       }
     ],
     "prices": {
-      "price": "490000",
-      "regular_price": "490000"
+      "price": "480000",
+      "regular_price": "480000"
     },
     "on_sale": false,
     "image": "/assets/images/products/set-hu-gia-vi-thuy-tinh-ccko/01.jpg",
     "sizes": [
       {
         "name": "Set 3 hũ màu đen (HD41)",
-        "price": "490000",
-        "regular_price": "490000"
+        "price": "480000",
+        "regular_price": "480000"
       },
       {
         "name": "Set 4 hũ màu đen (HD42)",
-        "price": "570000",
-        "regular_price": "570000"
+        "price": "560000",
+        "regular_price": "560000"
       },
       {
         "name": "Set 4 hũ màu vàng (HD42)",
-        "price": "570000",
-        "regular_price": "570000"
+        "price": "560000",
+        "regular_price": "560000"
       }
     ],
     "in_stock": true,
-    "updated_at": "2026-11-20T01:20:41.466Z"
+    "updated_at": "2026-12-21T06:25:56.587Z"
   },
   {
     "id": 3000,
