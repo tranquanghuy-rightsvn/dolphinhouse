@@ -260,25 +260,25 @@
       }
     ],
     "prices": {
-      "price": "950000",
-      "regular_price": "950000"
+      "price": "940000",
+      "regular_price": "940000"
     },
     "on_sale": false,
     "image": "/assets/images/products/noi-gang-atiso-mini-moos-by-fine-16cm/07.jpg",
     "sizes": [
       {
         "name": "Đỏ mận",
-        "price": "950000",
-        "regular_price": "950000"
+        "price": "940000",
+        "regular_price": "940000"
       },
       {
         "name": "Xanh lá",
-        "price": "950000",
-        "regular_price": "950000"
+        "price": "940000",
+        "regular_price": "940000"
       }
     ],
     "in_stock": true,
-    "updated_at": "2026-11-23T07:39:17.975Z"
+    "updated_at": "2026-12-21T06:25:19.293Z"
   },
   {
     "id": 3004,
