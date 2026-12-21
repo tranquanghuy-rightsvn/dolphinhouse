@@ -969,35 +969,35 @@
       }
     ],
     "prices": {
-      "price": "2190000",
-      "regular_price": "2190000"
+      "price": "2170000",
+      "regular_price": "2170000"
     },
     "on_sale": false,
     "image": "/assets/images/products/may-xay-ca-nhan-wmf-mix-go-touch/01.jpg",
     "sizes": [
       {
         "name": "Đen",
-        "price": "2190000",
-        "regular_price": "2190000"
+        "price": "2170000",
+        "regular_price": "2170000"
       },
       {
         "name": "Trắng",
-        "price": "2190000",
-        "regular_price": "2190000"
+        "price": "2170000",
+        "regular_price": "2170000"
       },
       {
         "name": "Xanh nhạt",
-        "price": "2190000",
-        "regular_price": "2190000"
+        "price": "2170000",
+        "regular_price": "2170000"
       },
       {
         "name": "Hồng phấn",
-        "price": "2190000",
-        "regular_price": "2190000"
+        "price": "2170000",
+        "regular_price": "2170000"
       }
     ],
     "in_stock": true,
-    "updated_at": "2026-11-16T03:35:05.935Z"
+    "updated_at": "2026-12-21T06:28:24.695Z"
   },
   {
     "id": 2982,
