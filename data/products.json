@@ -795,7 +795,7 @@
       }
     ],
     "prices": {
-      "price": "690000",
+      "price": "680000",
       "regular_price": "680000"
     },
     "on_sale": false,
@@ -803,17 +803,17 @@
     "sizes": [
       {
         "name": "Xám (Grey)",
-        "price": "690000",
+        "price": "680000",
         "regular_price": "680000"
       },
       {
         "name": "Tím (Pink)",
-        "price": "690000",
+        "price": "680000",
         "regular_price": "680000"
       }
     ],
     "in_stock": true,
-    "updated_at": "2026-11-16T03:45:06.649Z"
+    "updated_at": "2026-12-21T06:27:49.439Z"
   },
   {
     "id": 2986,
