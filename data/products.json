@@ -1096,30 +1096,30 @@
       }
     ],
     "prices": {
-      "price": "490000",
-      "regular_price": "490000"
+      "price": "480000",
+      "regular_price": "480000"
     },
     "on_sale": false,
     "image": "/assets/images/products/chao-gang-oval-gkoch-fd24c-phu-men-su/01.jpg",
     "sizes": [
       {
         "name": "Đỏ",
-        "price": "490000",
-        "regular_price": "490000"
+        "price": "480000",
+        "regular_price": "480000"
       },
       {
         "name": "Xanh olive",
-        "price": "490000",
-        "regular_price": "490000"
+        "price": "480000",
+        "regular_price": "480000"
       },
       {
         "name": "Cam",
-        "price": "490000",
-        "regular_price": "490000"
+        "price": "480000",
+        "regular_price": "480000"
       }
     ],
     "in_stock": true,
-    "updated_at": "2026-12-09T06:16:12.471Z"
+    "updated_at": "2026-12-21T06:28:50.533Z"
   },
   {
     "id": 2979,
