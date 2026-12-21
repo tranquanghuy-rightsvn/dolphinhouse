@@ -1500,30 +1500,30 @@
       }
     ],
     "prices": {
-      "price": "750000",
-      "regular_price": "750000"
+      "price": "740000",
+      "regular_price": "740000"
     },
     "on_sale": false,
     "image": "/assets/images/products/may-say-toc-bldc-tiross-ts4323-1500w/01.jpg",
     "sizes": [
       {
         "name": "Trắng",
-        "price": "750000",
-        "regular_price": "750000"
+        "price": "740000",
+        "regular_price": "740000"
       },
       {
         "name": "Hồng",
-        "price": "750000",
-        "regular_price": "750000"
+        "price": "740000",
+        "regular_price": "740000"
       },
       {
         "name": "Xanh",
-        "price": "750000",
-        "regular_price": "750000"
+        "price": "740000",
+        "regular_price": "740000"
       }
     ],
     "in_stock": true,
-    "updated_at": "2026-11-16T03:46:36.242Z"
+    "updated_at": "2026-12-21T06:31:04.311Z"
   },
   {
     "id": 2964,
