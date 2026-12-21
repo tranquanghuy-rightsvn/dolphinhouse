@@ -20,25 +20,25 @@
       }
     ],
     "prices": {
-      "price": "4990000",
-      "regular_price": "4990000"
+      "price": "4970000",
+      "regular_price": "4970000"
     },
     "on_sale": false,
     "image": "/assets/images/products/may-hut-am-robitek-dh25/01.jpg",
     "sizes": [
       {
         "name": "DH25 Hút ẩm tiêu chuẩn",
-        "price": "4990000",
-        "regular_price": "4990000"
+        "price": "4970000",
+        "regular_price": "4970000"
       },
       {
         "name": "DH25 2in1 Hút ẩm + Lọc không khí",
-        "price": "5490000",
-        "regular_price": "5490000"
+        "price": "5470000",
+        "regular_price": "5470000"
       }
     ],
     "in_stock": true,
-    "updated_at": "2026-12-18T07:06:33.281Z"
+    "updated_at": "2026-12-21T06:24:30.573Z"
   },
   {
     "id": 3009,
