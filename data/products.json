@@ -473,25 +473,25 @@
       }
     ],
     "prices": {
-      "price": "680000",
-      "regular_price": "680000"
+      "price": "670000",
+      "regular_price": "670000"
     },
     "on_sale": false,
     "image": "/assets/images/products/hop-dung-ban-chai-tu-kho-joseph-joseph-easystore/01.jpg",
     "sizes": [
       {
         "name": "Xám nhạt (70575)",
-        "price": "680000",
-        "regular_price": "680000"
+        "price": "670000",
+        "regular_price": "670000"
       },
       {
         "name": "Trắng (70510)",
-        "price": "680000",
-        "regular_price": "680000"
+        "price": "670000",
+        "regular_price": "670000"
       }
     ],
     "in_stock": true,
-    "updated_at": "2026-11-04T09:04:15.125Z"
+    "updated_at": "2026-12-21T06:26:14.846Z"
   },
   {
     "id": 2998,
