@@ -5225,25 +5225,25 @@
       }
     ],
     "prices": {
-      "price": "499000",
-      "regular_price": "499000"
+      "price": "489000",
+      "regular_price": "489000"
     },
     "on_sale": false,
     "image": "/assets/images/products/p1280-gallery-01-600x800-2.jpg",
     "sizes": [
       {
         "name": "29cm",
-        "price": "499000",
-        "regular_price": "499000"
+        "price": "489000",
+        "regular_price": "489000"
       },
       {
         "name": "22cm",
-        "price": "320000",
-        "regular_price": "320000"
+        "price": "310000",
+        "regular_price": "310000"
       }
     ],
     "in_stock": true,
-    "updated_at": "2026-11-16T04:01:29.811Z"
+    "updated_at": "2026-12-21T06:50:19.022Z"
   },
   {
     "id": 1277,
