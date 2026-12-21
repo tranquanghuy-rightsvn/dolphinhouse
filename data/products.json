@@ -1020,25 +1020,25 @@
       }
     ],
     "prices": {
-      "price": "6250000",
-      "regular_price": "6250000"
+      "price": "6230000",
+      "regular_price": "6230000"
     },
     "on_sale": false,
     "image": "/assets/images/products/may-xay-sinh-to-smeg-blf03-15-lit/01.jpg",
     "sizes": [
       {
         "name": "Kem",
-        "price": "6250000",
-        "regular_price": "6250000"
+        "price": "6230000",
+        "regular_price": "6230000"
       },
       {
         "name": "Đỏ",
-        "price": "6250000",
-        "regular_price": "6250000"
+        "price": "6230000",
+        "regular_price": "6230000"
       }
     ],
     "in_stock": true,
-    "updated_at": "2026-11-16T03:45:16.452Z"
+    "updated_at": "2026-12-21T06:28:35.157Z"
   },
   {
     "id": 2981,
