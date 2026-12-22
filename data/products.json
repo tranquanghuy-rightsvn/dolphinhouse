@@ -1,5 +1,46 @@
 [
   {
+    "id": 3012,
+    "name": "Chảo sâu lòng inox 3 lớp Letek Wokpan 24–26cm kèm vung kính",
+    "slug": "chao-sau-long-inox-letek-wokpan",
+    "sku": "",
+    "brand_names": [
+      "Letek"
+    ],
+    "categories": [
+      {
+        "id": 100,
+        "name": "Nồi chảo cao cấp",
+        "slug": "chao"
+      },
+      {
+        "id": 42,
+        "name": "Bếp thông minh & dụng cụ nấu ăn",
+        "slug": "do-dung-nha-bep"
+      }
+    ],
+    "prices": {
+      "price": "475000",
+      "regular_price": "475000"
+    },
+    "on_sale": false,
+    "image": "/assets/images/products/chao-sau-long-inox-letek-wokpan/01.jpg",
+    "sizes": [
+      {
+        "name": "24 cm (LWP24)",
+        "price": "475000",
+        "regular_price": "475000"
+      },
+      {
+        "name": "26 cm (LWP26)",
+        "price": "578000",
+        "regular_price": "578000"
+      }
+    ],
+    "in_stock": true,
+    "updated_at": "2026-12-22T06:49:06.664Z"
+  },
+  {
     "id": 3011,
     "name": "Nồi cơm điện lòng inox 304 Robitek Vita Rice RC12 1,2L",
     "slug": "noi-com-dien-robitek-vita-rice-rc12",
