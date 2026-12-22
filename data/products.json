@@ -1,5 +1,56 @@
 [
   {
+    "id": 3013,
+    "name": "Nồi inox 304 đáy 3 lớp Robitek PureSteel 16–24cm kèm nắp kính",
+    "slug": "noi-inox-robitek-puresteel",
+    "sku": "",
+    "brand_names": [
+      "Robitek"
+    ],
+    "categories": [
+      {
+        "id": 99,
+        "name": "Nồi & xửng hấp",
+        "slug": "xong-noi"
+      },
+      {
+        "id": 42,
+        "name": "Bếp thông minh & dụng cụ nấu ăn",
+        "slug": "do-dung-nha-bep"
+      }
+    ],
+    "prices": {
+      "price": "535000",
+      "regular_price": "535000"
+    },
+    "on_sale": false,
+    "image": "/assets/images/products/noi-inox-robitek-puresteel/01.jpg",
+    "sizes": [
+      {
+        "name": "16 cm - 2,1L (CP16)",
+        "price": "535000",
+        "regular_price": "535000"
+      },
+      {
+        "name": "18 cm - 2,8L (CP18)",
+        "price": "575000",
+        "regular_price": "575000"
+      },
+      {
+        "name": "20 cm - 3,6L (CP20)",
+        "price": "635000",
+        "regular_price": "635000"
+      },
+      {
+        "name": "24 cm - 6,1L (CP24)",
+        "price": "733000",
+        "regular_price": "733000"
+      }
+    ],
+    "in_stock": true,
+    "updated_at": "2026-12-22T09:43:34.236Z"
+  },
+  {
     "id": 3012,
     "name": "Chảo sâu lòng inox 3 lớp Letek Wokpan 24–26cm kèm vung kính",
     "slug": "chao-sau-long-inox-letek-wokpan",
