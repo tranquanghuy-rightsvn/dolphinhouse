@@ -1,5 +1,35 @@
 [
   {
+    "id": 3016,
+    "name": "Nồi cơm điện tách đường lòng inox 316L Robitek Color RC18 1,8L",
+    "slug": "noi-com-dien-robitek-color-rc18",
+    "sku": "RC18",
+    "brand_names": [
+      "Robitek"
+    ],
+    "categories": [
+      {
+        "id": 8,
+        "name": "Điện gia dụng",
+        "slug": "dien-gia-dung"
+      },
+      {
+        "id": 42,
+        "name": "Bếp thông minh & dụng cụ nấu ăn",
+        "slug": "do-dung-nha-bep"
+      }
+    ],
+    "prices": {
+      "price": "2490000",
+      "regular_price": "2490000"
+    },
+    "on_sale": false,
+    "image": "/assets/images/products/noi-com-dien-robitek-color-rc18/01.jpg",
+    "sizes": [],
+    "in_stock": true,
+    "updated_at": "2026-12-29T08:08:05.287Z"
+  },
+  {
     "id": 3015,
     "name": "Nồi cơm điện lòng inox 304 Robitek Nutricook Pro RC10 1 lít",
     "slug": "noi-com-dien-robitek-nutricook-pro-rc10",
