@@ -178,5 +178,13 @@
   {
     "name": "nồi gang gkoch",
     "slug": "noi-gang-gkoch"
+  },
+  {
+    "name": "noi gang bep tu",
+    "slug": "noi-gang-bep-tu"
+  },
+  {
+    "name": "kinh nghiem chon mua",
+    "slug": "kinh-nghiem-chon-mua"
   }
 ]
