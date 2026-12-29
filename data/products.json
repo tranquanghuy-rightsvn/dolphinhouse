@@ -1,5 +1,35 @@
 [
   {
+    "id": 3018,
+    "name": "Nồi nấu chậm lòng gốm oval Robitek RB4000 4 lít hầm xương",
+    "slug": "noi-nau-cham-robitek-rb4000",
+    "sku": "RB4000",
+    "brand_names": [
+      "Robitek"
+    ],
+    "categories": [
+      {
+        "id": 8,
+        "name": "Điện gia dụng",
+        "slug": "dien-gia-dung"
+      },
+      {
+        "id": 42,
+        "name": "Bếp thông minh & dụng cụ nấu ăn",
+        "slug": "do-dung-nha-bep"
+      }
+    ],
+    "prices": {
+      "price": "990000",
+      "regular_price": "990000"
+    },
+    "on_sale": false,
+    "image": "/assets/images/products/noi-nau-cham-robitek-rb4000/01.jpg",
+    "sizes": [],
+    "in_stock": true,
+    "updated_at": "2026-12-29T08:09:15.183Z"
+  },
+  {
     "id": 3017,
     "name": "Nồi nấu chậm lòng gốm sứ Robitek RB3000 3 lít núm vặn cơ",
     "slug": "noi-nau-cham-robitek-rb3000",
