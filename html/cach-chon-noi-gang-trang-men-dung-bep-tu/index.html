@@ -34,49 +34,119 @@
 <link rel="alternate" type="application/rss+xml" title="Tin tức Dolphin House" href="/feed.xml">
 <link rel="stylesheet" href="/css/styles.css">
 <link rel="stylesheet" href="/css/smart.css">
-<style>.smc-a.smc-a.smc-a{color: var(--smc-text, #1e293b);
+<style>.smc-a.smc-a.smc-a{container-name: smc;
+  container-type: inline-size;
+  color: var(--smc-text, #1e293b);
+  background: var(--smc-bg, #ffffff);
   font-family: var(--smc-font-body, system-ui, -apple-system, sans-serif);
   font-size: 16.5px;
-  line-height: 1.8;}.smc-a.smc-a.smc-a h2,.smc-a.smc-a.smc-a h3{color: var(--smc-primary, #0f172a);
-  font-family: var(--smc-font-heading, inherit);
+  line-height: 1.78;}.smc-a.smc-a.smc-a *{box-sizing: border-box;}.smc-a.smc-a.smc-a h2,.smc-a.smc-a.smc-a h3{color: var(--smc-primary, #1c1917);
+  font-family: var(--smc-font-heading, system-ui, -apple-system, sans-serif);
   font-weight: 700;
-  line-height: 1.35;}.smc-a.smc-a.smc-a h2{font-size: clamp(22px, 3.5vw, 28px);
-  margin: 36px 0 16px;
-  padding-bottom: 10px;
-  border-bottom: 2px solid color-mix(in srgb, var(--smc-primary, #0f172a) 15%, transparent);}.smc-a.smc-a.smc-a h3{font-size: 18.5px;
-  margin: 24px 0 10px;}.smc-a.smc-a.smc-a p{margin: 0 0 16px;}.smc-a.smc-a.smc-a ul{list-style: disc;
-  padding-left: 22px;
-  margin: 0 0 18px;}.smc-a.smc-a.smc-a li{margin-bottom: 8px;}.smc-a.smc-a.smc-a a{color: var(--smc-accent, #c2410c);
+  line-height: 1.35;}.smc-a.smc-a.smc-a h2{font-size: clamp(22px, 3.2vw, 28px);
+  margin: 0 0 16px;}.smc-a.smc-a.smc-a h3{font-size: 17.5px;
+  margin: 0 0 8px;}.smc-a.smc-a.smc-a p{margin: 0 0 14px;}.smc-a.smc-a.smc-a p:last-child{margin-bottom: 0;}.smc-a.smc-a.smc-a a{color: var(--smc-accent, #b45309);
   font-weight: 600;
   text-decoration: underline;
-  text-underline-offset: 3px;}.smc-a.smc-a.smc-a a:hover{color: var(--smc-primary, #0f172a);}.smc-a.smc-a.smc-a table{width: 100%;
-  margin: 20px 0 28px;
-  border-collapse: collapse;
-  border-radius: var(--smc-radius, 8px);
-  overflow: hidden;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.04);}.smc-a.smc-a.smc-a th,.smc-a.smc-a.smc-a td{padding: 12px 15px;
-  border: 1px solid var(--smc-border, #e2e8f0);
+  text-underline-offset: 3px;}.smc-a.smc-a.smc-a a:hover{color: var(--smc-primary, #1c1917);}.smc-a.smc-a.smc-a .smc-kicker{display: inline-block;
+  color: var(--smc-accent, #b45309);
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 6px;}.smc-a.smc-a.smc-a .smc-lead-box{padding: 26px 28px;
+  background: linear-gradient(135deg, #faf8f5, #fff7ed);
+  border: 1px solid #e7e5e4;
+  border-left: 5px solid var(--smc-accent, #b45309);
+  border-radius: 14px;
+  margin-bottom: 24px;}.smc-a.smc-a.smc-a .smc-section{margin-top: 24px;
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid #e7e5e4;
+  border-radius: 16px;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03);}.smc-a.smc-a.smc-a .smc-table-wrap{overflow-x: auto;
+  margin: 18px 0 20px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;}.smc-a.smc-a.smc-a table{width: 100%;
+  margin: 0;
+  border-collapse: collapse;}.smc-a.smc-a.smc-a th,.smc-a.smc-a.smc-a td{padding: 13px 16px;
+  border-bottom: 1px solid #e2e8f0;
   text-align: left;
-  vertical-align: top;}.smc-a.smc-a.smc-a th{background: var(--smc-primary, #0f172a);
+  vertical-align: top;}.smc-a.smc-a.smc-a th{background: #1c1917;
   color: #ffffff;
   font-weight: 650;
-  font-size: 15px;}.smc-a.smc-a.smc-a tbody tr:nth-child(even){background: var(--smc-surface, #f8fafc);}.smc-a.smc-a.smc-a figure{margin: 24px auto 30px;
-  text-align: center;}.smc-a.smc-a.smc-a figure img{display: block;
+  font-size: 14.5px;}.smc-a.smc-a.smc-a tbody tr:nth-child(even){background: #fafaf9;}.smc-a.smc-a.smc-a tbody tr:last-child td{border-bottom: 0;}.smc-a.smc-a.smc-a .smc-note{margin-top: 16px;
+  padding: 14px 18px;
+  background: #f8fafc;
+  border-left: 3px solid #94a3b8;
+  border-radius: 8px;
+  font-size: 15.5px;
+  color: #334155;}.smc-a.smc-a.smc-a .smc-grid-2{display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 18px 0;}.smc-a.smc-a.smc-a .smc-grid-3{display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 18px 0 0;}.smc-a.smc-a.smc-a .smc-card{padding: 18px 20px;
+  background: #fafaf9;
+  border: 1px solid #e7e5e4;
+  border-radius: 12px;}.smc-a.smc-a.smc-a .smc-card-dark{background: #1c1917;
+  color: #f5f5f4;
+  border-color: #292524;}.smc-a.smc-a.smc-a .smc-card-dark h3{color: #fbbf24;}.smc-a.smc-a.smc-a .smc-card-light{background: #fffbeb;
+  border-color: #fde68a;}.smc-a.smc-a.smc-a .smc-badge{display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  color: #9a3412;
+  background: #ffedd5;
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin-bottom: 10px;}.smc-a.smc-a.smc-a .smc-figure{margin: 24px auto;
+  text-align: center;}.smc-a.smc-a.smc-a .smc-figure img{display: block;
   margin: 0 auto;
   max-width: min(590px, 100%);
+  width: 100%;
   height: auto;
-  border-radius: var(--smc-radius, 10px);
-  box-shadow: 0 4px 14px rgba(0,0,0,0.08);}.smc-a.smc-a.smc-a figure figcaption{font-size: 14px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.1);}.smc-a.smc-a.smc-a .smc-figure figcaption{font-size: 14px;
   color: #64748b;
   max-width: min(590px, 100%);
-  margin: 8px auto 0;
+  margin: 10px auto 0;
   text-align: center;
-  font-style: italic;}.smc-a.smc-a.smc-a .smc-answer-box,.smc-a.smc-a.smc-a .smc-cluster-box{margin: 24px 0 30px;
-  padding: 20px 22px;
-  background: #f8fafc;
-  border: 1px solid #e2e8f0;
-  border-left: 4px solid var(--smc-accent, #c2410c);
-  border-radius: var(--smc-radius, 8px);}.smc-a.smc-a.smc-a .smc-answer-box h3,.smc-a.smc-a.smc-a .smc-cluster-box h3{margin-top: 0;}</style>
+  font-style: italic;}.smc-a.smc-a.smc-a .smc-step-card{display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 18px;
+  background: #fafaf9;
+  border: 1px solid #e7e5e4;
+  border-radius: 12px;}.smc-a.smc-a.smc-a .smc-num{flex: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: #1c1917;
+  color: #fbbf24;
+  font-weight: 800;
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;}.smc-a.smc-a.smc-a .smc-faq-item{border: 1px solid #e7e5e4;
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin-top: 12px;
+  background: #fafaf9;}.smc-a.smc-a.smc-a .smc-faq-item summary{cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;}.smc-a.smc-a.smc-a .smc-faq-item summary::-webkit-details-marker{display: none;}.smc-a.smc-a.smc-a .smc-faq-item summary h3{margin: 0;
+  font-size: 16.5px;}.smc-a.smc-a.smc-a .smc-faq-item p{margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #e7e5e4;
+  color: #334155;}.smc-a.smc-a.smc-a .smc-next-box{margin-top: 22px;
+  padding: 18px 22px;
+  background: linear-gradient(135deg, #fff7ed, #fafaf9);
+  border: 1px solid #fed7aa;
+  border-left: 4px solid var(--smc-accent, #b45309);
+  border-radius: 12px;}@container smc (max-width: 680px){.smc-a.smc-a.smc-a .smc-lead-box,.smc-a.smc-a.smc-a .smc-section{padding: 18px 16px;}.smc-a.smc-a.smc-a .smc-grid-2,.smc-a.smc-a.smc-a .smc-grid-3{grid-template-columns: 1fr;}}@media (max-width: 680px){.smc-a.smc-a.smc-a .smc-lead-box,.smc-a.smc-a.smc-a .smc-section{padding: 18px 16px;}.smc-a.smc-a.smc-a .smc-grid-2,.smc-a.smc-a.smc-a .smc-grid-3{grid-template-columns: 1fr;}}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Cách chọn nồi gang tráng men dùng bếp từ: 5 điểm chính cần lưu ý","image":["https://dolphinhouse.vn/assets/images/blog/cach-chon-noi-gang-trang-men-dung-bep-tu/01.jpg"],"datePublished":"2026-12-29","dateModified":"2026-12-29","author":{"@type":"Organization","name":"Dolphin House"},"publisher":{"@type":"Organization","name":"Dolphin House","logo":{"@type":"ImageObject","url":"https://dolphinhouse.vn/assets/images/site/dolphin-house-logo-320x100-1.webp"}},"mainEntityOfPage":"https://dolphinhouse.vn/cach-chon-noi-gang-trang-men-dung-bep-tu/","description":"Nồi gang tráng men ngày càng phổ biến trong gian bếp hiện đại, nhưng không phải mẫu nào cũng bắt từ tốt và hợp nhu cầu nấu."}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://dolphinhouse.vn/"},{"@type":"ListItem","position":2,"name":"Tin Tức","item":"https://dolphinhouse.vn/tin-tuc/"},{"@type":"ListItem","position":3,"name":"Cách chọn nồi gang tráng men dùng bếp từ: 5 điểm chính cần lưu ý","item":"https://dolphinhouse.vn/cach-chon-noi-gang-trang-men-dung-bep-tu/"}]}</script>
 </head>
@@ -188,107 +258,179 @@
         <span>Từ khóa: <a href="/tag/noi-gang-trang-men/">Nồi gang tráng men</a>, <a href="/tag/noi-gang-bep-tu/">Noi gang bep tu</a>, <a href="/tag/kinh-nghiem-chon-mua/">Kinh nghiem chon mua</a>, <a href="/tag/noi-gang-moos/">Nồi gang Moos</a></span>
       </div>
       </header>
-      <div class="tinymce"><div class="smc-root smc-a"><p>Nồi gang tráng men ngày càng xuất hiện nhiều trong căn bếp gia đình Việt nhờ giữ nhiệt lâu và bày bàn đẹp. Tuy nhiên, không phải ai cũng biết chiếc nồi nào hợp với bếp từ nhà mình và vừa vặn thói quen nấu hằng ngày.</p>
-<p>Chọn vội theo mẫu mã dễ gặp cảnh bếp từ kén đáy, bắt nhiệt chập chờn hoặc nồi quá nặng tay lúc dọn rửa. Để chọn đúng ngay từ đầu, bạn chỉ cần rà kỹ 5 điểm chính dưới đây.</p>
+      <div class="tinymce"><div class="smc-root smc-a" style="--smc-primary:#1c1917;--smc-accent:#b45309;"><section class="smc-lead-box">
+  <span class="smc-kicker">Kinh nghiệm chọn mua · Nồi gang dùng bếp từ</span>
+  <p>Nồi gang tráng men ngày càng xuất hiện nhiều trong căn bếp gia đình Việt nhờ giữ nhiệt lâu và bày bàn đẹp. Tuy nhiên, không phải ai cũng biết chiếc nồi nào hợp với bếp từ nhà mình và vừa vặn thói quen nấu hằng ngày.</p>
+  <p>Chọn vội theo mẫu mã dễ gặp cảnh bếp từ kén đáy, bắt nhiệt chập chờn hoặc nồi quá nặng tay lúc dọn rửa. Để chọn đúng ngay từ đầu, bạn chỉ cần rà kỹ 5 điểm chính dưới đây.</p>
+</section>
 
-<h2>1. Chọn cỡ nồi 16cm, 22cm hay 24cm để vừa vòng từ và đủ khẩu phần?</h2>
-<p>Bạn nên chọn đường kính đáy nồi phủ tối thiểu 70% vòng từ trên mặt bếp và tính sát theo số người ăn thường ngày để bếp nhận từ nhạy, truyền nhiệt đều. Chọn nồi quá to cho hai người vừa nặng tay lúc rửa vừa lâu sôi, còn nồi quá nhỏ đặt lệch lên vòng từ lớn đôi khi khiến bếp từ châu Âu báo lỗi không nhận diện.</p>
-<p>Trên các dòng bếp từ đôi hoặc bếp ba vùng nấu hiện nay, vùng nấu phụ thường rộng 14,5–16cm còn vùng nấu chính rộng 20–24cm. Dựa trên <strong>kinh nghiệm chọn nồi gang tráng men</strong> cho bếp gia đình Việt, bạn có thể đối chiếu nhanh qua bảng dưới đây:</p>
-<table>
-  <thead>
-    <tr>
-      <th>Cỡ nồi &amp; dung tích</th>
-      <th>Vòng từ &amp; nhu cầu nấu phù hợp</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>Cỡ mini 16 cm</strong><br>Khoảng 1 lít</td>
-      <td>Vừa khít vùng nấu nhỏ (14,5–16 cm) cho 1–2 người ăn; chuyên kho cá mẻ nhỏ, kho quẹt, nấu cháo cho bé hoặc chiên ngập dầu ít hao dầu như <a href="/san-pham/noi-gang-atiso-mini-moos-by-fine-16cm/">nồi gang búp atiso Moos 16cm</a> và <a href="/san-pham/noi-gang-bi-moos-mini-16cm/">nồi gang hình quả bí Moos 1 lít</a></td>
-    </tr>
-    <tr>
-      <td><strong>Cỡ vừa 21–22 cm</strong><br>Khoảng 3,2–3,3 lít</td>
-      <td>Khớp vùng nấu tiêu chuẩn (18–20 cm) cho gia đình 3–4 người; hợp kho thịt tàu, nấu canh sườn hoặc bò sốt vang như <a href="/san-pham/noi-gang-gkoch-cr22i-22cm-33-lit/">nồi gang GKÖCH CR22I 22 cm</a></td>
-    </tr>
-    <tr>
-      <td><strong>Cỡ lớn 24 cm</strong><br>Khoảng 3,7 lít (~4 kg)</td>
-      <td>Khớp vùng nấu lớn (20–24 cm) cho 4–6 người ăn; luộc gà nguyên con cỡ vừa, ninh xương phở, nấu lẩu bàn tiệc như <a href="/san-pham/noi-gang-moos-nd142-24cm-limited/">nồi gang đúc Moos ND142 24cm</a></td>
-    </tr>
-    <tr>
-      <td><strong>Dáng oval 24–25 cm</strong><br>Thành thấp rộng</td>
-      <td>Hợp vùng từ linh hoạt (FlexZone) hoặc vùng nấu tròn trung bình để áp chảo bít tết, nướng đút lò và bày thẳng lên bàn như <a href="/san-pham/chao-gang-oval-gkoch-fd24c-phu-men-su/">chảo gang oval GKÖCH FD24C</a></td>
-    </tr>
-  </tbody>
-</table>
-<p>Ngoài đường kính miệng, bạn hãy để ý thêm chiều sâu thân nồi. Cùng cỡ miệng 16cm nhưng mẫu có thành sâu 7cm sẽ giữ dầu gọn bên trong khi chiên ngập dầu cánh gà hay chả giò, hạn chế bắn dầu ra mặt kính bếp từ hơn hẳn chảo nông.</p>
+<section class="smc-section">
+  <span class="smc-kicker">Điểm 01 · Cỡ đáy &amp; vòng từ</span>
+  <h2>1. Chọn cỡ nồi 16cm, 22cm hay 24cm để vừa vòng từ và đủ khẩu phần?</h2>
+  <p>Bạn nên chọn đường kính đáy nồi phủ tối thiểu 70% vòng từ trên mặt bếp và tính sát theo số người ăn thường ngày để bếp nhận từ nhạy, truyền nhiệt đều. Chọn nồi quá to cho hai người vừa nặng tay lúc rửa vừa lâu sôi, còn nồi quá nhỏ đặt lệch lên vòng từ lớn đôi khi khiến bếp từ châu Âu báo lỗi không nhận diện.</p>
+  <p>Trên các dòng bếp từ đôi hoặc bếp ba vùng nấu hiện nay, vùng nấu phụ thường rộng 14,5–16cm còn vùng nấu chính rộng 20–24cm. Dựa trên <strong>kinh nghiệm chọn nồi gang tráng men</strong> cho bếp gia đình Việt, bạn có thể đối chiếu nhanh qua bảng dưới đây:</p>
+  <div class="smc-table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Cỡ nồi &amp; dung tích</th>
+          <th>Vòng từ &amp; nhu cầu nấu phù hợp</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Cỡ mini 16 cm</strong><br>Khoảng 1 lít</td>
+          <td>Vừa khít vùng nấu nhỏ (14,5–16 cm) cho 1–2 người ăn; chuyên kho cá mẻ nhỏ, kho quẹt, nấu cháo cho bé hoặc chiên ngập dầu ít hao dầu như <a href="/san-pham/noi-gang-atiso-mini-moos-by-fine-16cm/">nồi gang búp atiso Moos 16cm</a> và <a href="/san-pham/noi-gang-bi-moos-mini-16cm/">nồi gang hình quả bí Moos 1 lít</a></td>
+        </tr>
+        <tr>
+          <td><strong>Cỡ vừa 21–22 cm</strong><br>Khoảng 3,2–3,3 lít</td>
+          <td>Khớp vùng nấu tiêu chuẩn (18–20 cm) cho gia đình 3–4 người; hợp kho thịt tàu, nấu canh sườn hoặc bò sốt vang như <a href="/san-pham/noi-gang-gkoch-cr22i-22cm-33-lit/">nồi gang GKÖCH CR22I 22 cm</a></td>
+        </tr>
+        <tr>
+          <td><strong>Cỡ lớn 24 cm</strong><br>Khoảng 3,7 lít (~4 kg)</td>
+          <td>Khớp vùng nấu lớn (20–24 cm) cho 4–6 người ăn; luộc gà nguyên con cỡ vừa, ninh xương phở, nấu lẩu bàn tiệc như <a href="/san-pham/noi-gang-moos-nd142-24cm-limited/">nồi gang đúc Moos ND142 24cm</a></td>
+        </tr>
+        <tr>
+          <td><strong>Dáng oval 24–25 cm</strong><br>Thành thấp rộng</td>
+          <td>Hợp vùng từ linh hoạt (FlexZone) hoặc vùng nấu tròn trung bình để áp chảo bít tết, nướng đút lò và bày thẳng lên bàn như <a href="/san-pham/chao-gang-oval-gkoch-fd24c-phu-men-su/">chảo gang oval GKÖCH FD24C</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="smc-note">Ngoài đường kính miệng, bạn hãy để ý thêm chiều sâu thân nồi. Cùng cỡ miệng 16cm nhưng mẫu có thành sâu 7cm sẽ giữ dầu gọn bên trong khi chiên ngập dầu cánh gà hay chả giò, hạn chế bắn dầu ra mặt kính bếp từ hơn hẳn chảo nông.</p>
+</section>
 
-<h2>2. Khả năng bắt từ và truyền nhiệt của cốt gang, mặt đáy</h2>
-<p>Bếp từ làm nóng trực tiếp vào lõi sắt của cốt gang, nên khả năng bắt nhiệt nhanh và đều phụ thuộc vào độ dày thành đáy và độ phẳng mặt đáy ngoài. Một chiếc nồi gang bắt từ tốt sẽ nhận nhiệt êm, ít ồn và giữ lửa đầm suốt bữa nấu.</p>
-<p>Cốt gang đúc dày khoảng 3,5–4 mm (như GKÖCH CR22I hay Moos ND142) tích nhiệt sâu và tỏa đều từ đáy lên thành nồi. Khi nước đã sôi, bạn chỉ cần hạ công suất xuống mức thấp mà món kho hầm vẫn sôi đều, hạn chế cháy bén ở tâm đáy. Ngược lại, nồi đúc mỏng hoặc lẫn bọt khí dễ nóng gắt cục bộ và nhanh nguội khi tắt bếp.</p>
-<p>Cùng với độ dày cốt gang, mặt đáy ngoài cần được mài phẳng khít và phủ lớp men mịn. Nếu đáy cong vênh dù chỉ 1–2 mm, khe hở không khí sẽ làm cuộn dây từ bắt nhiệt chập chờn, phát tiếng kêu rè và tốn điện hơn. Đáy phẳng phủ men láng cũng giúp nồi nặng 6–7 kg khi đầy canh đặt êm, không gây xước dăm mặt kính bếp từ.</p>
+<section class="smc-section">
+  <span class="smc-kicker">Điểm 02 · Bắt từ &amp; truyền nhiệt</span>
+  <h2>2. Khả năng bắt từ và truyền nhiệt của cốt gang, mặt đáy</h2>
+  <p>Bếp từ làm nóng trực tiếp vào lõi sắt của cốt gang, nên khả năng bắt nhiệt nhanh và đều phụ thuộc vào độ dày thành đáy và độ phẳng mặt đáy ngoài. Một chiếc nồi gang bắt từ tốt sẽ nhận nhiệt êm, ít ồn và giữ lửa đầm suốt bữa nấu.</p>
+  <div class="smc-grid-2">
+    <article class="smc-card">
+      <span class="smc-badge">Cốt gang dày 3,5–4 mm</span>
+      <p>Cốt gang đúc dày khoảng 3,5–4 mm (như GKÖCH CR22I hay Moos ND142) tích nhiệt sâu và tỏa đều từ đáy lên thành nồi. Khi nước đã sôi, bạn chỉ cần hạ công suất xuống mức thấp mà món kho hầm vẫn sôi đều, hạn chế cháy bén ở tâm đáy. Ngược lại, nồi đúc mỏng hoặc lẫn bọt khí dễ nóng gắt cục bộ và nhanh nguội khi tắt bếp.</p>
+    </article>
+    <article class="smc-card">
+      <span class="smc-badge">Mặt đáy mài phẳng phủ men</span>
+      <p>Cùng với độ dày cốt gang, mặt đáy ngoài cần được mài phẳng khít và phủ lớp men mịn. Nếu đáy cong vênh dù chỉ 1–2 mm, khe hở không khí sẽ làm cuộn dây từ bắt nhiệt chập chờn, phát tiếng kêu rè và tốn điện hơn. Đáy phẳng phủ men láng cũng giúp nồi nặng 6–7 kg khi đầy canh đặt êm, không gây xước dăm mặt kính bếp từ.</p>
+    </article>
+  </div>
+  <figure class="smc-figure">
+    <img src="/assets/images/blog/cach-chon-noi-gang-trang-men-dung-bep-tu/02.jpg"
+         alt="Mặt đáy phẳng phủ men mịn của nồi gang Moos ND142 24cm đặt êm trên mặt bếp từ" width="590" height="590" loading="lazy">
+    <figcaption>Mặt đáy nồi gang được mài phẳng và tráng men láng mịn giúp bắt từ êm và bảo vệ mặt kính bếp từ.</figcaption>
+  </figure>
+  <p>Song song với mặt đáy, bạn nên thử luồn tay vào hai quai cầm bên thân nồi. Với dòng nồi gia đình từ 3 lít trở lên, quai đúc liền thân có lỗ luồn rộng giúp bạn đeo găng cách nhiệt và nhấc thẳng nồi khỏi mặt kính an toàn.</p>
+</section>
 
-<figure>
-  <img src="/assets/images/blog/cach-chon-noi-gang-trang-men-dung-bep-tu/02.jpg"
-       alt="Mặt đáy phẳng phủ men mịn của nồi gang Moos ND142 24cm đặt êm trên mặt bếp từ" width="590" height="590" loading="lazy">
-  <figcaption>Mặt đáy nồi gang được mài phẳng và tráng men láng mịn giúp bắt từ êm và bảo vệ mặt kính bếp từ.</figcaption>
-</figure>
+<section class="smc-section">
+  <span class="smc-kicker">Điểm 03 · Chọn màu lòng men</span>
+  <h2>3. Nên chọn lòng nồi phủ men đen mờ hay men trắng sáng?</h2>
+  <p>Gia đình Việt thường kho mặn, rim nước màu hoặc áp chảo nên ưu tiên lòng men đen mờ, còn nhà chuyên nấu súp kem và canh thanh nhẹ có thể chọn lòng men sáng. Cả hai bề mặt đều là men thủy tinh nung chảy ở nhiệt độ cao nên kháng axit tốt và không cần tôi dầu định kỳ như gang thô.</p>
+  <div class="smc-grid-2">
+    <article class="smc-card smc-card-dark">
+      <h3>Lòng nồi men đen mờ (Black matte enamel)</h3>
+      <p>Bề mặt nhám mịn chịu nhiệt áp chảo cao, tạo lớp xém cạnh thơm cho thịt cá trước khi đổ nước hầm và không lộ vết ố vàng của nghệ, cà chua hay nước mắm kho lâu năm.</p>
+    </article>
+    <article class="smc-card smc-card-light">
+      <h3>Lòng nồi men trắng hoặc kem bóng</h3>
+      <p>Giúp người nấu dễ căn chỉnh độ sánh và màu nước dùng khi nấu cháo trắng, súp nấm hoặc sốt bơ sữa, đổi lại cần ngâm rửa nhẹ tay ngay sau bữa ăn.</p>
+    </article>
+  </div>
+  <p class="smc-note">Khi mở nắp nhìn vào mép miệng nồi, bạn sẽ thấy phần gờ tiếp giáp nắp thường có màu xám mờ hơi nhám thay vì phủ men bóng dày như thân ngoài. Đây là lớp men lót chống gỉ có chủ đích của nhà sản xuất nhằm giảm nguy cơ mẻ men khi nắp gang nặng va chạm lúc đậy mở.</p>
+</section>
 
-<p>Song song với mặt đáy, bạn nên thử luồn tay vào hai quai cầm bên thân nồi. Với dòng nồi gia đình từ 3 lít trở lên, quai đúc liền thân có lỗ luồn rộng giúp bạn đeo găng cách nhiệt và nhấc thẳng nồi khỏi mặt kính an toàn.</p>
+<section class="smc-section">
+  <span class="smc-kicker">Điểm 04 · Nắp chấm gai &amp; núm vung</span>
+  <h2>4. Mặt dưới nắp có gai và chất liệu núm vung khác nhau ra sao?</h2>
+  <p>Nắp đúc chấm gai tròn bên dưới phù hợp cho các món hầm ninh lâu cần giữ độ mọng nước, trong khi núm vung bằng kim loại cho phép đặt cả nồi vào lò nướng. Lật ngửa chiếc nắp gang lên xem trước khi mua sẽ giúp bạn biết rõ chiếc nồi đó thiên về hầm kỹ hay bày bàn.</p>
+  <p>Ở các dòng nồi tròn cỡ 22–24cm chuyên ninh hầm, mặt dưới nắp đúc đều hàng chục chấm gai nổi để đón hơi nước bốc lên rồi nhỏ giọt ngược lại khắp mặt thực phẩm. Nhờ cơ chế tự tưới ẩm liên tục này, món gà hấp muối, vịt om sấu hay bò hầm tiêu xanh chín mềm mà ít bị cạn khô nước sốt.</p>
+  <figure class="smc-figure">
+    <img src="/assets/images/blog/cach-chon-noi-gang-trang-men-dung-bep-tu/03.jpg"
+         alt="Mặt dưới nắp nồi gang đúc nổi các chấm gai ngưng tụ hơi nước và ốc vít cố định núm" width="590" height="590" loading="lazy">
+    <figcaption>Hệ thống chấm gai đúc nổi dưới nắp giúp hơi nước ngưng tụ nhỏ đều xuống bề mặt món hầm.</figcaption>
+  </figure>
+  <p>Ở dòng nồi tạo hình củ quả bày bàn ăn như búp atiso hay quả bí ngô, mặt dưới nắp đi theo rãnh múi tự nhiên kèm ốc vít giữ núm kim loại. Núm bằng đồng hoặc thép không gỉ vừa bền chắc khi mở vung nóng, vừa không bị giòn nứt nếu bạn cho cả nồi vào lò nướng bánh mì ở mức 200–220 độ C.</p>
+</section>
 
-<h2>3. Nên chọn lòng nồi phủ men đen mờ hay men trắng sáng?</h2>
-<p>Gia đình Việt thường kho mặn, rim nước màu hoặc áp chảo nên ưu tiên lòng men đen mờ, còn nhà chuyên nấu súp kem và canh thanh nhẹ có thể chọn lòng men sáng. Cả hai bề mặt đều là men thủy tinh nung chảy ở nhiệt độ cao nên kháng axit tốt và không cần tôi dầu định kỳ như gang thô.</p>
-<div class="smc-answer-box">
-  <ul>
-    <li><strong>Lòng nồi men đen mờ (Black matte enamel):</strong> Bề mặt nhám mịn chịu nhiệt áp chảo cao, tạo lớp xém cạnh thơm cho thịt cá trước khi đổ nước hầm và không lộ vết ố vàng của nghệ, cà chua hay nước mắm kho lâu năm.</li>
-    <li><strong>Lòng nồi men trắng hoặc kem bóng:</strong> Giúp người nấu dễ căn chỉnh độ sánh và màu nước dùng khi nấu cháo trắng, súp nấm hoặc sốt bơ sữa, đổi lại cần ngâm rửa nhẹ tay ngay sau bữa ăn.</li>
-  </ul>
-</div>
-<p>Khi mở nắp nhìn vào mép miệng nồi, bạn sẽ thấy phần gờ tiếp giáp nắp thường có màu xám mờ hơi nhám thay vì phủ men bóng dày như thân ngoài. Đây là lớp men lót chống gỉ có chủ đích của nhà sản xuất nhằm giảm nguy cơ mẻ men khi nắp gang nặng va chạm lúc đậy mở.</p>
+<section class="smc-section">
+  <span class="smc-kicker">Điểm 05 · Dùng &amp; vệ sinh bền men</span>
+  <h2>5. Đun và vệ sinh trên bếp từ thế nào để lớp men không bị sốc nhiệt?</h2>
+  <p>Để giữ lớp men bền đẹp nhiều năm trên bếp từ, nguyên tắc quan trọng nhất là làm nóng nồi từ từ ở công suất vừa và chờ nồi nguội hẳn mới xả nước rửa. Bếp từ gia nhiệt trực tiếp vào đáy gang chỉ trong vài giây, nên thay đổi nhiệt độ đột ngột dễ tạo ứng suất làm rạn men.</p>
+  <div class="smc-grid-2">
+    <article class="smc-step-card">
+      <span class="smc-num">01</span>
+      <div>
+        <h3>Khởi động ở công suất trung bình thấp (mức 3–5)</h3>
+        <p>Cho sẵn một chút dầu ăn hoặc nước dùng rồi làm ấm nồi trong 1–2 phút đầu trước khi tăng nhiệt; không bật chế độ Booster cho chiếc nồi gang đang nguội lạnh.</p>
+      </div>
+    </article>
+    <article class="smc-step-card">
+      <span class="smc-num">02</span>
+      <div>
+        <h3>Hạ nhỏ công suất ngay khi nồi đã sôi</h3>
+        <p>Thân gang dày giữ nhiệt rất sâu nên chỉ cần duy trì mức nhiệt 2–4 là món kho hầm vẫn sôi đều, vừa tiết kiệm điện vừa hạn chế cháy bén đáy.</p>
+      </div>
+    </article>
+    <article class="smc-step-card">
+      <span class="smc-num">03</span>
+      <div>
+        <h3>Nhấc bổng hai tay và dùng dụng cụ đảo mềm</h3>
+        <p>Luôn nhấc thẳng nồi khi di chuyển trên mặt kính bếp từ và ưu tiên dùng muôi gỗ, tre hoặc phới silicone thay vì lấy muôi kim loại gõ mạnh vào thành nồi.</p>
+      </div>
+    </article>
+    <article class="smc-step-card">
+      <span class="smc-num">04</span>
+      <div>
+        <h3>Chờ nguội tự nhiên trước khi ngâm rửa</h3>
+        <p>Sau bữa ăn hãy để nồi hạ nhiệt rồi rửa bằng mút bọt biển mềm, cuối cùng dùng khăn khô lau sạch phần mép vành xám mờ và vùng ốc vít dưới nắp.</p>
+      </div>
+    </article>
+  </div>
+</section>
 
-<h2>4. Mặt dưới nắp có gai và chất liệu núm vung khác nhau ra sao?</h2>
-<p>Nắp đúc chấm gai tròn bên dưới phù hợp cho các món hầm ninh lâu cần giữ độ mọng nước, trong khi núm vung bằng kim loại cho phép đặt cả nồi vào lò nướng. Lật ngửa chiếc nắp gang lên xem trước khi mua sẽ giúp bạn biết rõ chiếc nồi đó thiên về hầm kỹ hay bày bàn.</p>
-<p>Ở các dòng nồi tròn cỡ 22–24cm chuyên ninh hầm, mặt dưới nắp đúc đều hàng chục chấm gai nổi để đón hơi nước bốc lên rồi nhỏ giọt ngược lại khắp mặt thực phẩm. Nhờ cơ chế tự tưới ẩm liên tục này, món gà hấp muối, vịt om sấu hay bò hầm tiêu xanh chín mềm mà ít bị cạn khô nước sốt.</p>
+<section class="smc-section">
+  <span class="smc-kicker">Kiểm tra nhanh · 1 phút khi nhận hàng</span>
+  <h2>Ba bước kiểm tra nhanh chiếc nồi gang tráng men ngay khi nhận hàng</h2>
+  <p>Trước khi bóc tem mang đi rửa lần đầu, bạn chỉ mất khoảng một phút kiểm tra ngoại quan tại bàn bếp để yên tâm chiếc nồi đạt độ hoàn thiện tốt. Ba điểm cần quan sát gồm độ cân bằng của đáy, độ khít của vành vung và bề mặt lớp men trong lòng nồi.</p>
+  <div class="smc-grid-3">
+    <article class="smc-card">
+      <span class="smc-badge">Bước 1</span>
+      <h3>Đặt thử lên mặt kính bếp từ (chưa bật điện)</h3>
+      <p>Ấn nhẹ bốn góc quai nồi xem đáy có nằm im phăng phắc trên mặt kính không, đảm bảo đáy không bị bập bênh.</p>
+    </article>
+    <article class="smc-card">
+      <span class="smc-badge">Bước 2</span>
+      <h3>Đậy nắp và xoay nhẹ quanh miệng nồi</h3>
+      <p>Nắp gang đạt chuẩn sẽ ôm đều theo vành miệng mà không bị kênh vướng; khi mua mới trong thùng thường có sẵn 3–4 kẹp nhựa hoặc cao su cài ở mép để chống va đập.</p>
+    </article>
+    <article class="smc-card">
+      <span class="smc-badge">Bước 3</span>
+      <h3>Soi lòng men dưới ánh đèn sáng</h3>
+      <p>Bề mặt lòng men đen mờ cần phủ kín đều, không có vết nứt chân chim hay mảng bong tróc lộ cốt gang xám trắng bên dưới.</p>
+    </article>
+  </div>
+</section>
 
-<figure>
-  <img src="/assets/images/blog/cach-chon-noi-gang-trang-men-dung-bep-tu/03.jpg"
-       alt="Mặt dưới nắp nồi gang đúc nổi các chấm gai ngưng tụ hơi nước và ốc vít cố định núm" width="590" height="590" loading="lazy">
-  <figcaption>Hệ thống chấm gai đúc nổi dưới nắp giúp hơi nước ngưng tụ nhỏ đều xuống bề mặt món hầm.</figcaption>
-</figure>
+<section class="smc-section smc-faq">
+  <span class="smc-kicker">Giải đáp thêm</span>
+  <h2>Câu hỏi thường gặp khi dùng nồi gang tráng men trên bếp từ</h2>
+  <details class="smc-faq-item" open>
+    <summary><h3>Đặt nồi gang mini 16cm lên vùng nấu lớn của bếp từ châu Âu có nhận từ không?</h3></summary>
+    <p>Phần lớn bếp từ đôi hiện đại đều có vùng nấu nhỏ 14,5–16cm nhận nhạy ngay các mẫu nồi gang 16cm. Nếu đặt nồi đáy nhỏ vào tâm vùng nấu lớn 22–24cm mà bếp báo lỗi chưa phủ đủ từ, bạn chỉ cần chuyển nồi sang vùng nấu nhỏ bên cạnh.</p>
+  </details>
+  <details class="smc-faq-item" open>
+    <summary><h3>Lỡ kho cá hoặc nấu sốt bị cháy sệt dưới đáy lòng men đen mờ thì làm sạch thế nào?</h3></summary>
+    <p>Bạn không nên dùng búi cước thép hay dao cạo vết cháy trên mặt men. Hãy chờ nồi nguội, đun sôi nước ấm pha 1–2 thìa bột baking soda khoảng 5–10 phút rồi ngâm thêm 15 phút để lớp cháy tự bong mềm trước khi lau bằng mút rửa chén.</p>
+  </details>
+  <details class="smc-faq-item" open>
+    <summary><h3>Nồi gang tráng men có cho vào máy rửa bát hằng ngày được không?</h3></summary>
+    <p>Bạn vẫn nên ưu tiên rửa tay để giữ độ bóng đẹp của lớp men màu bên ngoài lâu dài. Hóa chất tẩy kiềm mạnh và chu trình sấy nóng lặp lại mỗi ngày trong máy rửa bát có thể làm bề mặt men ngoài giảm độ bóng sau vài năm.</p>
+  </details>
 
-<p>Ở dòng nồi tạo hình củ quả bày bàn ăn như búp atiso hay quả bí ngô, mặt dưới nắp đi theo rãnh múi tự nhiên kèm ốc vít giữ núm kim loại. Núm bằng đồng hoặc thép không gỉ vừa bền chắc khi mở vung nóng, vừa không bị giòn nứt nếu bạn cho cả nồi vào lò nướng bánh mì ở mức 200–220 độ C.</p>
-
-<h2>5. Đun và vệ sinh trên bếp từ thế nào để lớp men không bị sốc nhiệt?</h2>
-<p>Để giữ lớp men bền đẹp nhiều năm trên bếp từ, nguyên tắc quan trọng nhất là làm nóng nồi từ từ ở công suất vừa và chờ nồi nguội hẳn mới xả nước rửa. Bếp từ gia nhiệt trực tiếp vào đáy gang chỉ trong vài giây, nên thay đổi nhiệt độ đột ngột dễ tạo ứng suất làm rạn men.</p>
-<div class="smc-cluster-box">
-  <ul>
-    <li><strong>Khởi động ở mức công suất trung bình thấp (mức 3–5):</strong> Cho sẵn một chút dầu ăn hoặc nước dùng rồi làm ấm nồi trong 1–2 phút đầu trước khi tăng nhiệt; không bật chế độ Booster cho chiếc nồi gang đang nguội lạnh.</li>
-    <li><strong>Hạ nhỏ công suất ngay khi nồi đã sôi:</strong> Thân gang dày giữ nhiệt rất sâu nên chỉ cần duy trì mức nhiệt 2–4 là món kho hầm vẫn sôi đều, vừa tiết kiệm điện vừa hạn chế cháy bén đáy.</li>
-    <li><strong>Nhấc bổng hai tay và dùng dụng cụ đảo mềm:</strong> Luôn nhấc thẳng nồi khi di chuyển trên mặt kính bếp từ và ưu tiên dùng muôi gỗ, tre hoặc phới silicone thay vì lấy muôi kim loại gõ mạnh vào thành nồi.</li>
-    <li><strong>Chờ nguội tự nhiên trước khi ngâm rửa:</strong> Sau bữa ăn hãy để nồi hạ nhiệt rồi rửa bằng mút bọt biển mềm, cuối cùng dùng khăn khô lau sạch phần mép vành xám mờ và vùng ốc vít dưới nắp.</li>
-  </ul>
-</div>
-
-<h2>Ba bước kiểm tra nhanh chiếc nồi gang tráng men ngay khi nhận hàng</h2>
-<p>Trước khi bóc tem mang đi rửa lần đầu, bạn chỉ mất khoảng một phút kiểm tra ngoại quan tại bàn bếp để yên tâm chiếc nồi đạt độ hoàn thiện tốt. Ba điểm cần quan sát gồm độ cân bằng của đáy, độ khít của vành vung và bề mặt lớp men trong lòng nồi.</p>
-<div class="smc-answer-box">
-  <ul>
-    <li><strong>Đặt thử lên mặt phẳng kính của bếp từ (chưa bật điện):</strong> Ấn nhẹ bốn góc quai nồi xem đáy có nằm im phăng phắc trên mặt kính không, đảm bảo đáy không bị bập bênh.</li>
-    <li><strong>Đậy nắp và xoay nhẹ quanh miệng nồi:</strong> Nắp gang đạt chuẩn sẽ ôm đều theo vành miệng mà không bị kênh vướng; khi mua mới trong thùng thường có sẵn 3–4 kẹp nhựa hoặc cao su cài ở mép để chống va đập.</li>
-    <li><strong>Soi lòng men dưới ánh đèn sáng:</strong> Bề mặt lòng men đen mờ cần phủ kín đều, không có vết nứt chân chim hay mảng bong tróc lộ cốt gang xám trắng bên dưới.</li>
-  </ul>
-</div>
-
-<h2>Câu hỏi thường gặp khi dùng nồi gang tráng men trên bếp từ</h2>
-<h3>Đặt nồi gang mini 16cm lên vùng nấu lớn của bếp từ châu Âu có nhận từ không?</h3>
-<p>Phần lớn bếp từ đôi hiện đại đều có vùng nấu nhỏ 14,5–16cm nhận nhạy ngay các mẫu nồi gang 16cm. Nếu đặt nồi đáy nhỏ vào tâm vùng nấu lớn 22–24cm mà bếp báo lỗi chưa phủ đủ từ, bạn chỉ cần chuyển nồi sang vùng nấu nhỏ bên cạnh.</p>
-
-<h3>Lỡ kho cá hoặc nấu sốt bị cháy sệt dưới đáy lòng men đen mờ thì làm sạch thế nào?</h3>
-<p>Bạn không nên dùng búi cước thép hay dao cạo vết cháy trên mặt men. Hãy chờ nồi nguội, đun sôi nước ấm pha 1–2 thìa bột baking soda khoảng 5–10 phút rồi ngâm thêm 15 phút để lớp cháy tự bong mềm trước khi lau bằng mút rửa chén.</p>
-
-<h3>Nồi gang tráng men có cho vào máy rửa bát hằng ngày được không?</h3>
-<p>Bạn vẫn nên ưu tiên rửa tay để giữ độ bóng đẹp của lớp men màu bên ngoài lâu dài. Hóa chất tẩy kiềm mạnh và chu trình sấy nóng lặp lại mỗi ngày trong máy rửa bát có thể làm bề mặt men ngoài giảm độ bóng sau vài năm.</p>
-
-<p>Bên cạnh các <strong>tiêu chí mua nồi gang bếp từ</strong> ở trên, bạn có thể xem thêm bài <a href="/noi-gang-la-gi/">nồi gang là gì</a>. Bạn cũng có thể đối chiếu trực tiếp toàn bộ mẫu <a href="/danh-muc/do-dung-nha-bep/noi-gang-trang-men/">nồi gang tráng men</a> đang có sẵn tại cửa hàng.</p></div></div>
+  <div class="smc-next-box">
+    <p>Bên cạnh các <strong>tiêu chí mua nồi gang bếp từ</strong> ở trên, bạn có thể xem thêm bài <a href="/noi-gang-la-gi/">nồi gang là gì</a>. Bạn cũng có thể đối chiếu trực tiếp toàn bộ mẫu <a href="/danh-muc/do-dung-nha-bep/noi-gang-trang-men/">nồi gang tráng men</a> đang có sẵn tại cửa hàng.</p>
+  </div>
+</section></div></div>
       <nav class="post-navigation">
         <a class="nav-prev" href="/hang-gkoch/"><small>Bài trước</small>Giới thiệu thương hiệu Gkoch: Đồ gia dụng thiết kế từ cuộc sống</a>
         
