@@ -1,5 +1,35 @@
 [
   {
+    "id": 3017,
+    "name": "Nồi nấu chậm lòng gốm sứ Robitek RB3000 3 lít núm vặn cơ",
+    "slug": "noi-nau-cham-robitek-rb3000",
+    "sku": "RB3000",
+    "brand_names": [
+      "Robitek"
+    ],
+    "categories": [
+      {
+        "id": 8,
+        "name": "Điện gia dụng",
+        "slug": "dien-gia-dung"
+      },
+      {
+        "id": 42,
+        "name": "Bếp thông minh & dụng cụ nấu ăn",
+        "slug": "do-dung-nha-bep"
+      }
+    ],
+    "prices": {
+      "price": "890000",
+      "regular_price": "890000"
+    },
+    "on_sale": false,
+    "image": "/assets/images/products/noi-nau-cham-robitek-rb3000/01.jpg",
+    "sizes": [],
+    "in_stock": true,
+    "updated_at": "2026-12-29T08:08:36.800Z"
+  },
+  {
     "id": 3016,
     "name": "Nồi cơm điện tách đường lòng inox 316L Robitek Color RC18 1,8L",
     "slug": "noi-com-dien-robitek-color-rc18",
