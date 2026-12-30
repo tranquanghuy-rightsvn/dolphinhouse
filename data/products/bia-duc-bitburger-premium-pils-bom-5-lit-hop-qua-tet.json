@@ -1,0 +1,61 @@
+{
+  "id": 3024,
+  "name": "Bia Đức Bitburger Premium Pils Bom 5 Lít Hộp Quà Tết",
+  "slug": "bia-duc-bitburger-premium-pils-bom-5-lit-hop-qua-tet",
+  "sku": "TP117",
+  "permalink": "san-pham.html?slug=bia-duc-bitburger-premium-pils-bom-5-lit-hop-qua-tet",
+  "short_description": "<p>Bia Đức Bitburger Premium Pils bom 5 lít có vòi rót trực tiếp, đi kèm hộp quà sắc đỏ họa tiết vàng kim quai xách chỉn chu cho dịp biếu Tết.</p>",
+  "description": "<h2>Dòng bia Pilsner Đức nấu theo luật tinh khiết Reinheitsgebot</h2>\n<p>Bitburger Premium Pils ra đời từ năm 1817 tại vùng Bitburg, Đức, nấu theo tiêu chuẩn tinh khiết bia Đức Reinheitsgebot với hoa bia Hallertau và Bitburger Siegelhopfen đặc trưng. Bia mang sắc vàng óng trong trẻo, lớp bọt trắng mịn và vị đắng thanh sảng khoái của dòng Pils truyền thống.</p>\n<h2>Bom 5 lít tích hợp vòi rót và hộp quà Tết sắc đỏ vàng kim</h2>\n<p>Thiết kế bom thiếc 5 lít gắn sẵn vòi rót trực tiếp giúp bạn khui và rót bia tươi mát ngay trên bàn tiệc tất niên hay mâm cỗ tân niên. Vỏ hộp quà màu đỏ phối họa tiết vàng kim kèm quai xách chắc tay tạo diện mạo lịch sự khi biếu tặng người thân, bạn bè hoặc khách hàng.</p>\n<p>Lưu ý: để hạn chế trào bọt, nên làm mát bom bia trong ngăn mát tủ lạnh khoảng 8–10 giờ trước khi mở vòi; không dùng cho người dưới 18 tuổi và không lái xe sau khi uống.</p>\n<h2>Thông số và hướng dẫn bảo quản</h2>\n<ul>\n<li><strong>Thương hiệu:</strong> Bitburger (sản xuất tại Đức)</li>\n<li><strong>Dòng bia:</strong> Premium Pils</li>\n<li><strong>Dung tích:</strong> Bom 5 lít tích hợp vòi rót trực tiếp</li>\n<li><strong>Đóng gói:</strong> Kèm hộp quà Tết đỏ họa tiết vàng kim có quai xách</li>\n<li><strong>Bảo quản:</strong> Nơi thoáng mát, tránh ánh nắng trực tiếp và va đập mạnh</li>\n</ul>\n<p>Xem thêm các mẫu quà biếu cuối năm tại danh mục <a href=\"/danh-muc/san-pham-ban-chay-mua-tet/\">sản phẩm bán chạy mùa Tết</a> của Dolphin House.</p>",
+  "on_sale": false,
+  "prices": {
+    "price": "930000",
+    "regular_price": "930000",
+    "sale_price": "930000",
+    "price_range": null,
+    "currency_code": "VND",
+    "currency_symbol": "₫",
+    "currency_minor_unit": 0,
+    "currency_decimal_separator": ".",
+    "currency_thousand_separator": ".",
+    "currency_prefix": "",
+    "currency_suffix": " ₫"
+  },
+  "average_rating": "0",
+  "review_count": 0,
+  "categories": [
+    {
+      "id": 174,
+      "name": "Sản phẩm bán chạy mùa Tết",
+      "slug": "san-pham-ban-chay-mua-tet"
+    }
+  ],
+  "images": [
+    {
+      "src": "/assets/images/products/bia-duc-bitburger-premium-pils-bom-5-lit-hop-qua-tet/01.jpg",
+      "thumbnail": "/assets/images/products/bia-duc-bitburger-premium-pils-bom-5-lit-hop-qua-tet/01.jpg",
+      "alt": "Bia Đức Bitburger Premium Pils bom 5 lít hộp quà Tết"
+    },
+    {
+      "src": "/assets/images/products/bia-duc-bitburger-premium-pils-bom-5-lit-hop-qua-tet/02.jpg",
+      "thumbnail": "/assets/images/products/bia-duc-bitburger-premium-pils-bom-5-lit-hop-qua-tet/02.jpg",
+      "alt": "Bia Đức Bitburger Premium Pils bom 5 lít hộp quà Tết – hình 2"
+    },
+    {
+      "src": "/assets/images/products/bia-duc-bitburger-premium-pils-bom-5-lit-hop-qua-tet/03.jpg",
+      "thumbnail": "/assets/images/products/bia-duc-bitburger-premium-pils-bom-5-lit-hop-qua-tet/03.jpg",
+      "alt": "Bia Đức Bitburger Premium Pils bom 5 lít hộp quà Tết – hình 3"
+    },
+    {
+      "src": "/assets/images/products/bia-duc-bitburger-premium-pils-bom-5-lit-hop-qua-tet/04.jpg",
+      "thumbnail": "/assets/images/products/bia-duc-bitburger-premium-pils-bom-5-lit-hop-qua-tet/04.jpg",
+      "alt": "Bia Đức Bitburger Premium Pils bom 5 lít hộp quà Tết – hình 4"
+    }
+  ],
+  "sizes": [],
+  "in_stock": true,
+  "brand_names": [
+    "Bitburger"
+  ],
+  "smart": null,
+  "updated_at": "2026-12-30T08:32:53.650Z"
+}
