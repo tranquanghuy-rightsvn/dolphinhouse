@@ -6,7 +6,14 @@
     <atom:link href="https://dolphinhouse.vn/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kinh nghiệm chọn đồ gia dụng, mẹo dùng và bảo quản thiết bị nhà bếp từ Dolphin House.</description>
     <language>vi</language>
-    <lastBuildDate>Tue, 29 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Nồi gang tráng men có an toàn không?</title>
+      <link>https://dolphinhouse.vn/noi-gang-trang-men-co-an-toan-khong/</link>
+      <guid isPermaLink="true">https://dolphinhouse.vn/noi-gang-trang-men-co-an-toan-khong/</guid>
+      <pubDate>Wed, 30 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Nồi gang tráng men có an toàn không? Tìm hiểu bản chất men sứ, rủi ro chì và cadimi theo chuẩn ISO 4531, FDA, QCVN 12-4 và dấu hiệu men không nên dùng.</description>
+    </item>
     <item>
       <title>Vì sao nồi gang tráng men được nhiều người tin dùng?</title>
       <link>https://dolphinhouse.vn/tai-sao-noi-gang-trang-men-duoc-tin-dung/</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://dolphinhouse.vn/can-bep-hien-dai-can-nhung-nhom-san-pham-nao/</guid>
       <pubDate>Tue, 05 May 2026 01:00:00 GMT</pubDate>
       <description>Một căn bếp hiện đại không bắt đầu từ việc mua thật nhiều thiết bị. Nó bắt đầu từ khoảnh khắc bạn mở tủ và tìm thấy đúng chiếc nồi, đặt con dao xuống đúng chỗ, lấy rau ra sơ chế mà không phải dọn lại cả mặt bàn.</description>
-    </item>
-    <item>
-      <title>5 tiêu chí chọn đồ gia dụng thông minh cho gia đình trẻ</title>
-      <link>https://dolphinhouse.vn/tieu-chi-chon-do-gia-dung-thong-minh/</link>
-      <guid isPermaLink="true">https://dolphinhouse.vn/tieu-chi-chon-do-gia-dung-thong-minh/</guid>
-      <pubDate>Tue, 05 May 2026 01:00:00 GMT</pubDate>
-      <description>Gia đình trẻ thường phải làm nhiều việc trong cùng một ngày: đi làm, chăm con, nấu ăn, dọn nhà và cố giữ lại một chút thời gian cho nhau. Vì thế, một món đồ gia dụng thông minh không nên chỉ khiến căn nhà trông hiện đại hơn.</description>
     </item>
   </channel>
 </rss>
