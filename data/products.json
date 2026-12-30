@@ -1,5 +1,30 @@
 [
   {
+    "id": 3038,
+    "name": "Đùi Heo Muối Đen Mini Rút Xương Pont Ibérico 750g Kèm Dao Giá Đỡ",
+    "slug": "dui-heo-muoi-den-mini-rut-xuong-pont-iberico-750g",
+    "sku": "TP19",
+    "brand_names": [
+      "Pont"
+    ],
+    "categories": [
+      {
+        "id": 174,
+        "name": "Sản phẩm bán chạy mùa Tết",
+        "slug": "san-pham-ban-chay-mua-tet"
+      }
+    ],
+    "prices": {
+      "price": "2490000",
+      "regular_price": "2490000"
+    },
+    "on_sale": false,
+    "image": "/assets/images/products/dui-heo-muoi-den-mini-rut-xuong-pont-iberico-750g/01.jpg",
+    "sizes": [],
+    "in_stock": true,
+    "updated_at": "2026-12-30T08:45:32.457Z"
+  },
+  {
     "id": 3037,
     "name": "Set Quà Tết Đùi Heo Muối España Premium Hộp Gỗ Óc Chó",
     "slug": "set-qua-tet-dui-heo-muoi-espana-premium-hop-go-oc-cho",
