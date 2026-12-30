@@ -1,5 +1,30 @@
 [
   {
+    "id": 3029,
+    "name": "Kẹo Socola Merci Lovelies Đức Hộp Lục Giác 185g",
+    "slug": "keo-socola-merci-lovelies-duc-hop-luc-giac-185g",
+    "sku": "TP48",
+    "brand_names": [
+      "Merci"
+    ],
+    "categories": [
+      {
+        "id": 174,
+        "name": "Sản phẩm bán chạy mùa Tết",
+        "slug": "san-pham-ban-chay-mua-tet"
+      }
+    ],
+    "prices": {
+      "price": "260000",
+      "regular_price": "260000"
+    },
+    "on_sale": false,
+    "image": "/assets/images/products/keo-socola-merci-lovelies-duc-hop-luc-giac-185g/01.jpg",
+    "sizes": [],
+    "in_stock": true,
+    "updated_at": "2026-12-30T08:39:41.437Z"
+  },
+  {
     "id": 3028,
     "name": "Kẹo Socola Hạt Dẻ Ferrero Rocher Hộp Nơ Vàng 225g (18 Viên)",
     "slug": "keo-socola-hat-de-ferrero-rocher-hop-no-vang-225g",
