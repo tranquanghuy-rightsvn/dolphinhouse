@@ -1,0 +1,61 @@
+{
+  "id": 3033,
+  "name": "Salami Tây Ban Nha España Salchichón de Toledo 260g",
+  "slug": "salami-tay-ban-nha-espana-salchichon-de-toledo-260g",
+  "sku": "TP119",
+  "permalink": "san-pham.html?slug=salami-tay-ban-nha-espana-salchichon-de-toledo-260g",
+  "short_description": "<p>Salami Tây Ban Nha España Salchichón de Toledo 260g làm từ thịt heo ướp muối tiêu ủ chín tự nhiên, đóng gói hút chân không tiện khai vị và biếu tặng Tết.</p>",
+  "description": "<h2>Hương vị Salchichón de Toledo ủ chín truyền thống Tây Ban Nha</h2>\n<p>España Salchichón de Toledo 260g được chế biến từ thịt heo tuyển chọn, ướp muối, tiêu và gia vị truyền thống rồi ủ chín tự nhiên để thớ thịt săn chắc nhưng vẫn mềm thơm. Lớp phấn trắng mỏng bên ngoài vỏ là lớp mốc ăn được tự nhiên giúp định hình mùi thơm đặc trưng của dòng salami châu Âu.</p>\n<h2>Cách thưởng thức chuẩn vị tapas trong tiệc Tết</h2>\n<p>Bạn chỉ cần bóc lớp vỏ ngoài (tùy khẩu vị) rồi thái lát mỏng để dùng trực tiếp làm món khai vị. Salami hợp vị khi bày cùng phô mai, bánh mì nướng giòn, quả ôliu xanh và dùng kèm rượu vang đỏ hoặc bia Đức trong các buổi họp mặt đầu năm.</p>\n<p>Bao bì España hút chân không nhỏ gọn, sạch sẽ, dễ ghép cùng rượu vang và đùi heo muối thành set quà biếu gọn đẹp.</p>\n<h2>Quy cách và bảo quản</h2>\n<ul>\n<li><strong>Thương hiệu:</strong> España (xuất xứ Tây Ban Nha)</li>\n<li><strong>Trọng lượng:</strong> 260g, đóng gói hút chân không</li>\n<li><strong>Bảo quản:</strong> Chưa mở để nơi khô mát; sau khi cắt lát nên bọc kín bảo quản trong ngăn mát tủ lạnh và dùng sớm</li>\n</ul>\n<p>Tham khảo thêm các dòng đùi heo muối và hộp quà Tây Ban Nha trong danh mục <a href=\"/danh-muc/san-pham-ban-chay-mua-tet/\">sản phẩm bán chạy mùa Tết</a>.</p>",
+  "on_sale": false,
+  "prices": {
+    "price": "390000",
+    "regular_price": "390000",
+    "sale_price": "390000",
+    "price_range": null,
+    "currency_code": "VND",
+    "currency_symbol": "₫",
+    "currency_minor_unit": 0,
+    "currency_decimal_separator": ".",
+    "currency_thousand_separator": ".",
+    "currency_prefix": "",
+    "currency_suffix": " ₫"
+  },
+  "average_rating": "0",
+  "review_count": 0,
+  "categories": [
+    {
+      "id": 174,
+      "name": "Sản phẩm bán chạy mùa Tết",
+      "slug": "san-pham-ban-chay-mua-tet"
+    }
+  ],
+  "images": [
+    {
+      "src": "/assets/images/products/salami-tay-ban-nha-espana-salchichon-de-toledo-260g/01.jpg",
+      "thumbnail": "/assets/images/products/salami-tay-ban-nha-espana-salchichon-de-toledo-260g/01.jpg",
+      "alt": "Salami Tây Ban Nha España Salchichón de Toledo 260g"
+    },
+    {
+      "src": "/assets/images/products/salami-tay-ban-nha-espana-salchichon-de-toledo-260g/02.jpg",
+      "thumbnail": "/assets/images/products/salami-tay-ban-nha-espana-salchichon-de-toledo-260g/02.jpg",
+      "alt": "Salami Tây Ban Nha España Salchichón de Toledo 260g – hình 2"
+    },
+    {
+      "src": "/assets/images/products/salami-tay-ban-nha-espana-salchichon-de-toledo-260g/03.jpg",
+      "thumbnail": "/assets/images/products/salami-tay-ban-nha-espana-salchichon-de-toledo-260g/03.jpg",
+      "alt": "Salami Tây Ban Nha España Salchichón de Toledo 260g – hình 3"
+    },
+    {
+      "src": "/assets/images/products/salami-tay-ban-nha-espana-salchichon-de-toledo-260g/04.jpg",
+      "thumbnail": "/assets/images/products/salami-tay-ban-nha-espana-salchichon-de-toledo-260g/04.jpg",
+      "alt": "Salami Tây Ban Nha España Salchichón de Toledo 260g – hình 4"
+    }
+  ],
+  "sizes": [],
+  "in_stock": true,
+  "brand_names": [
+    "España"
+  ],
+  "smart": null,
+  "updated_at": "2026-12-30T08:42:31.046Z"
+}
