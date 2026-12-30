@@ -1,5 +1,30 @@
 [
   {
+    "id": 3028,
+    "name": "Kẹo Socola Hạt Dẻ Ferrero Rocher Hộp Nơ Vàng 225g (18 Viên)",
+    "slug": "keo-socola-hat-de-ferrero-rocher-hop-no-vang-225g",
+    "sku": "TP10",
+    "brand_names": [
+      "Ferrero"
+    ],
+    "categories": [
+      {
+        "id": 174,
+        "name": "Sản phẩm bán chạy mùa Tết",
+        "slug": "san-pham-ban-chay-mua-tet"
+      }
+    ],
+    "prices": {
+      "price": "490000",
+      "regular_price": "490000"
+    },
+    "on_sale": false,
+    "image": "/assets/images/products/keo-socola-hat-de-ferrero-rocher-hop-no-vang-225g/01.jpg",
+    "sizes": [],
+    "in_stock": true,
+    "updated_at": "2026-12-30T08:38:55.766Z"
+  },
+  {
     "id": 3027,
     "name": "Khay Pha Lê Chia 5 Ngăn Godinger Dublin 35,6cm",
     "slug": "khay-pha-le-chia-5-ngan-godinger-dublin-35-6cm",
