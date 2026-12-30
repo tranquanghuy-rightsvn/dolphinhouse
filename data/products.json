@@ -1,5 +1,30 @@
 [
   {
+    "id": 3040,
+    "name": "Kẹo Socola Nhân Rượu Cherry Ferrero Mon Chéri Hộp Nơ 283g",
+    "slug": "keo-socola-nhan-ruou-cherry-ferrero-mon-cheri-283g",
+    "sku": "TP88",
+    "brand_names": [
+      "Ferrero"
+    ],
+    "categories": [
+      {
+        "id": 174,
+        "name": "Sản phẩm bán chạy mùa Tết",
+        "slug": "san-pham-ban-chay-mua-tet"
+      }
+    ],
+    "prices": {
+      "price": "499000",
+      "regular_price": "499000"
+    },
+    "on_sale": false,
+    "image": "/assets/images/products/keo-socola-nhan-ruou-cherry-ferrero-mon-cheri-283g/01.jpg",
+    "sizes": [],
+    "in_stock": true,
+    "updated_at": "2026-12-30T08:46:57.272Z"
+  },
+  {
     "id": 3039,
     "name": "Nồi Lẩu Điện 2Lock Korea 4 Lít 1500W Kèm Rổ Nhúng & Muôi",
     "slug": "noi-lau-dien-2lock-korea-4-lit-1500w",
