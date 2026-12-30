@@ -1,5 +1,41 @@
 [
   {
+    "id": 3030,
+    "name": "Kẹo Socola Đen Nhân Caramel Riesen Đức (377g / 900g)",
+    "slug": "keo-socola-den-nhan-caramel-riesen-duc",
+    "sku": "TP36-TP11",
+    "brand_names": [
+      "Riesen"
+    ],
+    "categories": [
+      {
+        "id": 174,
+        "name": "Sản phẩm bán chạy mùa Tết",
+        "slug": "san-pham-ban-chay-mua-tet"
+      }
+    ],
+    "prices": {
+      "price": "195000",
+      "regular_price": "195000"
+    },
+    "on_sale": false,
+    "image": "/assets/images/products/keo-socola-den-nhan-caramel-riesen-duc/01.jpg",
+    "sizes": [
+      {
+        "name": "Gói 377g (TP36)",
+        "price": "195000",
+        "regular_price": "195000"
+      },
+      {
+        "name": "Gói 900g (TP11)",
+        "price": "435000",
+        "regular_price": "435000"
+      }
+    ],
+    "in_stock": true,
+    "updated_at": "2026-12-30T08:40:24.074Z"
+  },
+  {
     "id": 3029,
     "name": "Kẹo Socola Merci Lovelies Đức Hộp Lục Giác 185g",
     "slug": "keo-socola-merci-lovelies-duc-hop-luc-giac-185g",
