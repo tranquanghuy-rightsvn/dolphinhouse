@@ -1,5 +1,41 @@
 [
   {
+    "id": 3041,
+    "name": "Đùi Heo Muối Nguyên Xương España Ibérico de Cebo de Campo 50%",
+    "slug": "dui-heo-muoi-nguyen-xuong-espana-iberico-de-cebo-de-campo",
+    "sku": "TP57-TP79",
+    "brand_names": [
+      "España"
+    ],
+    "categories": [
+      {
+        "id": 174,
+        "name": "Sản phẩm bán chạy mùa Tết",
+        "slug": "san-pham-ban-chay-mua-tet"
+      }
+    ],
+    "prices": {
+      "price": "5999000",
+      "regular_price": "5999000"
+    },
+    "on_sale": false,
+    "image": "/assets/images/products/dui-heo-muoi-nguyen-xuong-espana-iberico-de-cebo-de-campo/01.jpg",
+    "sizes": [
+      {
+        "name": "Đùi trước 5–5,5kg (TP57)",
+        "price": "5999000",
+        "regular_price": "5999000"
+      },
+      {
+        "name": "Đùi sau 8–8,5kg (TP79)",
+        "price": "9690000",
+        "regular_price": "9690000"
+      }
+    ],
+    "in_stock": true,
+    "updated_at": "2026-12-30T08:47:44.386Z"
+  },
+  {
     "id": 3040,
     "name": "Kẹo Socola Nhân Rượu Cherry Ferrero Mon Chéri Hộp Nơ 283g",
     "slug": "keo-socola-nhan-ruou-cherry-ferrero-mon-cheri-283g",
