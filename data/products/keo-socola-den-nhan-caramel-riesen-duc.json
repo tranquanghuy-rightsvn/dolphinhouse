@@ -1,0 +1,82 @@
+{
+  "id": 3030,
+  "name": "Kẹo Socola Đen Nhân Caramel Riesen Đức (377g / 900g)",
+  "slug": "keo-socola-den-nhan-caramel-riesen-duc",
+  "sku": "TP36-TP11",
+  "permalink": "san-pham.html?slug=keo-socola-den-nhan-caramel-riesen-duc",
+  "short_description": "<p>Kẹo socola đen nhân caramel Riesen của Đức có vỏ socola đậm đà bọc nhân caramel dẻo mịn, sẵn gói 377g và gói lớn 900g tiện bày khay kẹo Tết.</p>",
+  "description": "<h2>Vỏ socola đen đậm đà kết hợp nhân caramel dẻo mềm</h2>\n<p>Kẹo socola đen Riesen từ Đức tạo dấu ấn riêng nhờ lớp vỏ socola đen đậm vị cacao bọc ngoài phần nhân caramel socola dẻo mịn. Khi nhai chậm, vị đắng dịu của cacao mass và bơ cacao cân bằng với độ ngọt béo của caramel, rất hợp nhâm nhi cùng trà nóng ngày Tết.</p>\n<p>Thành phần sử dụng nguyên liệu quen thuộc gồm siro, whey đặc, cacao mass, bơ cacao và đường sữa tách kem; mỗi viên bọc giấy riêng sạch sẽ, dễ chia ra đĩa tiếp khách.</p>\n<h2>Hai quy cách gói 377g và 900g linh hoạt nhu cầu</h2>\n<ul>\n<li><strong>Gói 377g:</strong> Gọn nhẹ cho gia đình ít người thưởng thức hoặc xếp vào giỏ quà Tết nhỏ.</li>\n<li><strong>Gói lớn 900g:</strong> Tiết kiệm hơn cho gia đình đông khách, văn phòng hoặc mua chung dịp lễ Tết.</li>\n</ul>\n<p>Lưu ý: nhân kẹo có độ dẻo đặc trưng của caramel, nên cân nhắc khi dùng cho trẻ quá nhỏ hoặc người gặp vấn đề về răng.</p>\n<h2>Quy cách và bảo quản</h2>\n<ul>\n<li><strong>Thương hiệu:</strong> Riesen (Đức)</li>\n<li><strong>Quy cách:</strong> Gói 377g và gói 900g</li>\n<li><strong>Bảo quản:</strong> Giữ nơi khô ráo, thoáng mát, tránh nắng trực tiếp</li>\n</ul>\n<p>Xem thêm các loại bánh kẹo nhập khẩu tại danh mục <a href=\"/danh-muc/san-pham-ban-chay-mua-tet/\">sản phẩm bán chạy mùa Tết</a>.</p>",
+  "on_sale": false,
+  "prices": {
+    "price": "195000",
+    "regular_price": "195000",
+    "sale_price": "195000",
+    "price_range": null,
+    "currency_code": "VND",
+    "currency_symbol": "₫",
+    "currency_minor_unit": 0,
+    "currency_decimal_separator": ".",
+    "currency_thousand_separator": ".",
+    "currency_prefix": "",
+    "currency_suffix": " ₫"
+  },
+  "average_rating": "0",
+  "review_count": 0,
+  "categories": [
+    {
+      "id": 174,
+      "name": "Sản phẩm bán chạy mùa Tết",
+      "slug": "san-pham-ban-chay-mua-tet"
+    }
+  ],
+  "images": [
+    {
+      "src": "/assets/images/products/keo-socola-den-nhan-caramel-riesen-duc/01.jpg",
+      "thumbnail": "/assets/images/products/keo-socola-den-nhan-caramel-riesen-duc/01.jpg",
+      "alt": "Kẹo socola đen nhân caramel Riesen Đức"
+    },
+    {
+      "src": "/assets/images/products/keo-socola-den-nhan-caramel-riesen-duc/02.jpg",
+      "thumbnail": "/assets/images/products/keo-socola-den-nhan-caramel-riesen-duc/02.jpg",
+      "alt": "Kẹo socola đen nhân caramel Riesen Đức – hình 2"
+    },
+    {
+      "src": "/assets/images/products/keo-socola-den-nhan-caramel-riesen-duc/03.jpg",
+      "thumbnail": "/assets/images/products/keo-socola-den-nhan-caramel-riesen-duc/03.jpg",
+      "alt": "Kẹo socola đen nhân caramel Riesen Đức – hình 3"
+    },
+    {
+      "src": "/assets/images/products/keo-socola-den-nhan-caramel-riesen-duc/04.jpg",
+      "thumbnail": "/assets/images/products/keo-socola-den-nhan-caramel-riesen-duc/04.jpg",
+      "alt": "Kẹo socola đen nhân caramel Riesen Đức – hình 4"
+    },
+    {
+      "src": "/assets/images/products/keo-socola-den-nhan-caramel-riesen-duc/05.jpg",
+      "thumbnail": "/assets/images/products/keo-socola-den-nhan-caramel-riesen-duc/05.jpg",
+      "alt": "Kẹo socola đen nhân caramel Riesen Đức – hình 5"
+    },
+    {
+      "src": "/assets/images/products/keo-socola-den-nhan-caramel-riesen-duc/06.jpg",
+      "thumbnail": "/assets/images/products/keo-socola-den-nhan-caramel-riesen-duc/06.jpg",
+      "alt": "Kẹo socola đen nhân caramel Riesen Đức – hình 6"
+    }
+  ],
+  "sizes": [
+    {
+      "name": "Gói 377g (TP36)",
+      "price": "195000",
+      "regular_price": "195000"
+    },
+    {
+      "name": "Gói 900g (TP11)",
+      "price": "435000",
+      "regular_price": "435000"
+    }
+  ],
+  "in_stock": true,
+  "brand_names": [
+    "Riesen"
+  ],
+  "smart": null,
+  "updated_at": "2026-12-30T08:40:24.074Z"
+}
