@@ -1,5 +1,41 @@
 [
   {
+    "id": 3036,
+    "name": "Set Quà Tết Tây Ban Nha España Classic 3 Món Hộp Gỗ",
+    "slug": "set-qua-tet-tay-ban-nha-espana-classic-3-mon-hop-go",
+    "sku": "TP107-TP108",
+    "brand_names": [
+      "España"
+    ],
+    "categories": [
+      {
+        "id": 174,
+        "name": "Sản phẩm bán chạy mùa Tết",
+        "slug": "san-pham-ban-chay-mua-tet"
+      }
+    ],
+    "prices": {
+      "price": "2490000",
+      "regular_price": "2490000"
+    },
+    "on_sale": false,
+    "image": "/assets/images/products/set-qua-tet-tay-ban-nha-espana-classic-3-mon-hop-go/01.jpg",
+    "sizes": [
+      {
+        "name": "Curado 3 EC01 lợn trắng (TP107)",
+        "price": "2490000",
+        "regular_price": "2490000"
+      },
+      {
+        "name": "Ibérico 3 EC02 lợn đen (TP108)",
+        "price": "3590000",
+        "regular_price": "3590000"
+      }
+    ],
+    "in_stock": true,
+    "updated_at": "2026-12-30T08:44:19.751Z"
+  },
+  {
     "id": 3035,
     "name": "Set Quà Tết Tây Ban Nha España Classic 5 Món Kèm Vang",
     "slug": "set-qua-tet-tay-ban-nha-espana-classic-5-mon",
