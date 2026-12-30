@@ -1,5 +1,41 @@
 [
   {
+    "id": 3031,
+    "name": "Nho Khô Nguyên Cành Thompson Úc (Hộp 1kg / Hộp 4kg)",
+    "slug": "nho-kho-nguyen-canh-thompson-uc",
+    "sku": "TP62-TP63",
+    "brand_names": [
+      "Thompson Australia"
+    ],
+    "categories": [
+      {
+        "id": 174,
+        "name": "Sản phẩm bán chạy mùa Tết",
+        "slug": "san-pham-ban-chay-mua-tet"
+      }
+    ],
+    "prices": {
+      "price": "670000",
+      "regular_price": "670000"
+    },
+    "on_sale": false,
+    "image": "/assets/images/products/nho-kho-nguyen-canh-thompson-uc/01.jpg",
+    "sizes": [
+      {
+        "name": "Hộp đỏ 1kg (TP62)",
+        "price": "670000",
+        "regular_price": "670000"
+      },
+      {
+        "name": "Hộp trắng 4kg (TP63)",
+        "price": "2250000",
+        "regular_price": "2250000"
+      }
+    ],
+    "in_stock": true,
+    "updated_at": "2026-12-30T08:41:10.100Z"
+  },
+  {
     "id": 3030,
     "name": "Kẹo Socola Đen Nhân Caramel Riesen Đức (377g / 900g)",
     "slug": "keo-socola-den-nhan-caramel-riesen-duc",
