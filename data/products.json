@@ -1,5 +1,30 @@
 [
   {
+    "id": 3033,
+    "name": "Salami Tây Ban Nha España Salchichón de Toledo 260g",
+    "slug": "salami-tay-ban-nha-espana-salchichon-de-toledo-260g",
+    "sku": "TP119",
+    "brand_names": [
+      "España"
+    ],
+    "categories": [
+      {
+        "id": 174,
+        "name": "Sản phẩm bán chạy mùa Tết",
+        "slug": "san-pham-ban-chay-mua-tet"
+      }
+    ],
+    "prices": {
+      "price": "390000",
+      "regular_price": "390000"
+    },
+    "on_sale": false,
+    "image": "/assets/images/products/salami-tay-ban-nha-espana-salchichon-de-toledo-260g/01.jpg",
+    "sizes": [],
+    "in_stock": true,
+    "updated_at": "2026-12-30T08:42:31.046Z"
+  },
+  {
     "id": 3032,
     "name": "Nho Khô Ngón Tay Nguyên Cành Úc Little Gemz (1kg / 3kg)",
     "slug": "nho-kho-ngon-tay-nguyen-canh-uc-little-gemz",
