@@ -1,5 +1,35 @@
 [
   {
+    "id": 3021,
+    "name": "Máy ép chậm trục kép Robitek Elite Juicer SJ98 màu kem",
+    "slug": "may-ep-cham-robitek-elite-juicer-sj98",
+    "sku": "SJ98",
+    "brand_names": [
+      "Robitek"
+    ],
+    "categories": [
+      {
+        "id": 8,
+        "name": "Điện gia dụng",
+        "slug": "dien-gia-dung"
+      },
+      {
+        "id": 42,
+        "name": "Bếp thông minh & dụng cụ nấu ăn",
+        "slug": "do-dung-nha-bep"
+      }
+    ],
+    "prices": {
+      "price": "2670000",
+      "regular_price": "2690000"
+    },
+    "on_sale": true,
+    "image": "/assets/images/products/may-ep-cham-robitek-elite-juicer-sj98/01.jpg",
+    "sizes": [],
+    "in_stock": true,
+    "updated_at": "2026-12-30T02:16:46.322Z"
+  },
+  {
     "id": 3020,
     "name": "Máy xay sinh tố cầm tay Robitek Milano RB-B01 1 lít pin sạc",
     "slug": "may-xay-sinh-to-cam-tay-robitek-milano-rb-b01",
