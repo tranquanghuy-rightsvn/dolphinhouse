@@ -1,5 +1,41 @@
 [
   {
+    "id": 3032,
+    "name": "Nho Khô Ngón Tay Nguyên Cành Úc Little Gemz (1kg / 3kg)",
+    "slug": "nho-kho-ngon-tay-nguyen-canh-uc-little-gemz",
+    "sku": "TP55-TP58",
+    "brand_names": [
+      "Little Gemz"
+    ],
+    "categories": [
+      {
+        "id": 174,
+        "name": "Sản phẩm bán chạy mùa Tết",
+        "slug": "san-pham-ban-chay-mua-tet"
+      }
+    ],
+    "prices": {
+      "price": "890000",
+      "regular_price": "890000"
+    },
+    "on_sale": false,
+    "image": "/assets/images/products/nho-kho-ngon-tay-nguyen-canh-uc-little-gemz/01.jpg",
+    "sizes": [
+      {
+        "name": "Hộp 1kg (TP55)",
+        "price": "890000",
+        "regular_price": "890000"
+      },
+      {
+        "name": "Thùng 3kg (TP58)",
+        "price": "2390000",
+        "regular_price": "2390000"
+      }
+    ],
+    "in_stock": true,
+    "updated_at": "2026-12-30T08:41:55.396Z"
+  },
+  {
     "id": 3031,
     "name": "Nho Khô Nguyên Cành Thompson Úc (Hộp 1kg / Hộp 4kg)",
     "slug": "nho-kho-nguyen-canh-thompson-uc",
