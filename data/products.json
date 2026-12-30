@@ -1,5 +1,30 @@
 [
   {
+    "id": 3023,
+    "name": "Bia Đen Tiệp Steiger Dark Lager 4,5% Két 24 Lon 500ml",
+    "slug": "bia-den-tiep-steiger-dark-lager-ket-24-lon-500ml",
+    "sku": "TP66",
+    "brand_names": [
+      "Pivovar Steiger"
+    ],
+    "categories": [
+      {
+        "id": 174,
+        "name": "Sản phẩm bán chạy mùa Tết",
+        "slug": "san-pham-ban-chay-mua-tet"
+      }
+    ],
+    "prices": {
+      "price": "1290000",
+      "regular_price": "1290000"
+    },
+    "on_sale": false,
+    "image": "/assets/images/products/bia-den-tiep-steiger-dark-lager-ket-24-lon-500ml/01.jpg",
+    "sizes": [],
+    "in_stock": true,
+    "updated_at": "2026-12-30T08:32:16.884Z"
+  },
+  {
     "id": 3022,
     "name": "Máy ép dầu thực vật inox 304 Robitek Oil Press RB-O01",
     "slug": "may-ep-dau-thuc-vat-robitek-oil-press-rb-o01",
