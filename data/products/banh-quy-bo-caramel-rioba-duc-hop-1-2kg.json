@@ -1,0 +1,66 @@
+{
+  "id": 3026,
+  "name": "Bánh Quy Bơ Caramel Rioba Đức Hộp 1,2kg",
+  "slug": "banh-quy-bo-caramel-rioba-duc-hop-1-2kg",
+  "sku": "TP30",
+  "permalink": "san-pham.html?slug=banh-quy-bo-caramel-rioba-duc-hop-1-2kg",
+  "short_description": "<p>Bánh quy bơ caramel Rioba Đức hộp lớn 1,2kg bọc riêng từng chiếc trong túi bạc giữ giòn lâu, thơm vị bơ caramel thoảng quế, tiện bày tiếp khách Tết.</p>",
+  "description": "<h2>Hương vị bánh quy bơ caramel giòn rụm và đóng gói từng chiếc</h2>\n<p>Bánh quy Rioba của Đức có kết cấu giòn rụm, thơm béo vị bơ hòa quyện ngọt nhẹ caramel cùng chút hương quế dịu. Vị bánh đậm đà vừa phải, rất hợp dùng kèm trà nóng, cà phê sáng hoặc bày mời khách đến chúc Tết.</p>\n<p>Điểm cộng lớn cho gia đình là mỗi chiếc bánh được bọc kín riêng trong túi bạc lịch sự. Cách đóng gói này giúp bánh giữ độ giòn lâu suốt mấy ngày Tết, không lo ỉu khi mở hộp nhiều lần và thuận tiện chia gọn ra đĩa.</p>\n<h2>Hộp lớn 1,2kg gọn cho gia đình đông người và văn phòng</h2>\n<p>Với trọng lượng 1,2kg, một hộp Rioba đáp ứng thoải mái nhu cầu tiếp khách cả mùa Tết cho gia đình hoặc đặt tại khu vực tiếp khách văn phòng, đồng thời làm quà biếu gọn đẹp và thiết thực.</p>\n<h2>Thông số và bảo quản</h2>\n<ul>\n<li><strong>Thương hiệu:</strong> Rioba (Đức)</li>\n<li><strong>Trọng lượng:</strong> Hộp lớn 1,2kg (từng chiếc bọc túi riêng)</li>\n<li><strong>Bảo quản:</strong> Giữ nơi khô ráo, thoáng mát, đậy kín hộp sau khi lấy bánh</li>\n</ul>\n<p>Xem thêm các loại bánh kẹo và đồ tiếp khách khác tại danh mục <a href=\"/danh-muc/san-pham-ban-chay-mua-tet/\">sản phẩm bán chạy mùa Tết</a>.</p>",
+  "on_sale": false,
+  "prices": {
+    "price": "550000",
+    "regular_price": "550000",
+    "sale_price": "550000",
+    "price_range": null,
+    "currency_code": "VND",
+    "currency_symbol": "₫",
+    "currency_minor_unit": 0,
+    "currency_decimal_separator": ".",
+    "currency_thousand_separator": ".",
+    "currency_prefix": "",
+    "currency_suffix": " ₫"
+  },
+  "average_rating": "0",
+  "review_count": 0,
+  "categories": [
+    {
+      "id": 174,
+      "name": "Sản phẩm bán chạy mùa Tết",
+      "slug": "san-pham-ban-chay-mua-tet"
+    }
+  ],
+  "images": [
+    {
+      "src": "/assets/images/products/banh-quy-bo-caramel-rioba-duc-hop-1-2kg/01.jpg",
+      "thumbnail": "/assets/images/products/banh-quy-bo-caramel-rioba-duc-hop-1-2kg/01.jpg",
+      "alt": "Bánh quy bơ caramel Rioba Đức hộp 1,2kg"
+    },
+    {
+      "src": "/assets/images/products/banh-quy-bo-caramel-rioba-duc-hop-1-2kg/02.jpg",
+      "thumbnail": "/assets/images/products/banh-quy-bo-caramel-rioba-duc-hop-1-2kg/02.jpg",
+      "alt": "Bánh quy bơ caramel Rioba Đức hộp 1,2kg – hình 2"
+    },
+    {
+      "src": "/assets/images/products/banh-quy-bo-caramel-rioba-duc-hop-1-2kg/03.jpg",
+      "thumbnail": "/assets/images/products/banh-quy-bo-caramel-rioba-duc-hop-1-2kg/03.jpg",
+      "alt": "Bánh quy bơ caramel Rioba Đức hộp 1,2kg – hình 3"
+    },
+    {
+      "src": "/assets/images/products/banh-quy-bo-caramel-rioba-duc-hop-1-2kg/04.jpg",
+      "thumbnail": "/assets/images/products/banh-quy-bo-caramel-rioba-duc-hop-1-2kg/04.jpg",
+      "alt": "Bánh quy bơ caramel Rioba Đức hộp 1,2kg – hình 4"
+    },
+    {
+      "src": "/assets/images/products/banh-quy-bo-caramel-rioba-duc-hop-1-2kg/05.jpg",
+      "thumbnail": "/assets/images/products/banh-quy-bo-caramel-rioba-duc-hop-1-2kg/05.jpg",
+      "alt": "Bánh quy bơ caramel Rioba Đức hộp 1,2kg – hình 5"
+    }
+  ],
+  "sizes": [],
+  "in_stock": true,
+  "brand_names": [
+    "Rioba"
+  ],
+  "smart": null,
+  "updated_at": "2026-12-30T08:34:19.020Z"
+}
