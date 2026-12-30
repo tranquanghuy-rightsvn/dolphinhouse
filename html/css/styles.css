@@ -709,6 +709,8 @@ h1, h2, h3, h4 { color: var(--teal-dark); font-weight: 500; margin: 0; }
 }
 .listing-description { color: #333; font-size: 14px; line-height: 1.7; margin-bottom: 14px; }
 .listing-description p { margin: 0 0 10px; }
+.listing-bottom-guide { margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--border); }
+.listing-bottom-guide .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .shop-toolbar { display: flex; align-items: center; justify-content: space-between; padding: 4px 0 20px; flex-wrap: wrap; gap: 12px; }
 .shop-toolbar #result-count { color: #333; font-size: 14px; }
 .shop-toolbar select {

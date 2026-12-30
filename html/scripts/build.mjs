@@ -442,14 +442,32 @@ function paginationHtml(basePath, totalPages, currentPage) {
 // `banner`/`description` are real per-category content — most categories have
 // neither on the live site (only heading + product grid), which is faithfully
 // reproduced here rather than filled in with invented copy.
-function buildListing({ basePath, title, description, banner, activePath, products, breadcrumbCurrent, breadcrumbHref, breadcrumbHrefLabel, embedJsonId, robots, introHtml = "" }) {
+function buildListing({
+  basePath,
+  title,
+  pageTitle,
+  metaDescriptionOverride,
+  description,
+  banner,
+  activePath,
+  products,
+  breadcrumbCurrent,
+  breadcrumbHref,
+  breadcrumbHrefLabel,
+  embedJsonId,
+  robots,
+  introHtml = "",
+  bottomHtml = "",
+}) {
   const lastmod = latestDate(products);
-  // Every listing page gets a real meta description: the term description
-  // when there is one, otherwise a generated one from the title — never
-  // left blank, unlike the visible on-page description block above it.
-  const metaDescriptionBase = description
-    ? metaDescription(description)
-    : `${title} chính hãng tại Dolphin House — giao hàng toàn quốc, tư vấn tận tâm, đổi trả theo chính sách.`;
+  // Every listing page gets a real meta description: explicit override first,
+  // then the term description when there is one, otherwise a generated one
+  // from the title — never left blank, unlike the visible description block.
+  const metaDescriptionBase =
+    metaDescriptionOverride ||
+    (description
+      ? metaDescription(description)
+      : `${title} chính hãng tại Dolphin House — giao hàng toàn quốc, tư vấn tận tâm, đổi trả theo chính sách.`);
   const listingImage = banner || (products[0] && products[0].images[0] && products[0].images[0].src) || undefined;
   const totalPages = Math.max(1, Math.ceil(products.length / PER_PAGE));
   for (let currentPage = 1; currentPage <= totalPages; currentPage++) {
@@ -486,13 +504,13 @@ function buildListing({ basePath, title, description, banner, activePath, produc
     <div id="listing-dynamic" data-base="${basePath}" data-page="${currentPage}">
     ${grid}
     <nav class="pagination" id="pagination">${paginationHtml(basePath, totalPages, currentPage)}</nav>
-    </div>
+    </div>${currentPage === 1 && bottomHtml ? `\n${bottomHtml}` : ""}
   </div>
 </main>
 <script type="application/json" id="${embedJsonId}">${JSON.stringify(products.map(compactProduct))}</script>`;
 
     const outPath = currentPage === 1 ? `${basePath}index.html` : `${basePath}page/${currentPage}/index.html`;
-    const pageTitle = currentPage === 1 ? `${title} | Dolphin House` : `${title} – Trang ${currentPage} | Dolphin House`;
+    const resolvedTitle = currentPage === 1 ? pageTitle || `${title} | Dolphin House` : `${title} – Trang ${currentPage} | Dolphin House`;
     const breadcrumbItems = [
       { name: "Trang chủ", url: "/" },
       ...(breadcrumbHref ? [{ name: breadcrumbHrefLabel, url: breadcrumbHref }] : []),
@@ -501,7 +519,7 @@ function buildListing({ basePath, title, description, banner, activePath, produc
     write(
       outPath.replace(/^\//, ""),
       page({
-        title: pageTitle,
+        title: resolvedTitle,
         description: metaDescriptionBase,
         path: outPath.replace(/index\.html$/, ""),
         image: listingImage,
@@ -599,14 +617,115 @@ function buildShop() {
   });
 }
 
+// Optional SEO enhancements for key category and brand landing pages where
+// the default `<title>` ("Name | Dolphin House") is too brief or the page
+// benefits from buying guides and internal links to editorial articles.
+const CATEGORY_SEO = {
+  "noi-gang-trang-men": {
+    pageTitle: "Nồi gang tráng men Moos, GKÖCH dùng bếp từ | Dolphin House",
+    metaDescription:
+      "Nồi gang tráng men Moos, GKÖCH chính hãng dùng bếp từ, giữ nhiệt sâu, không cần tôi dầu. Đủ cỡ 16cm–26cm, tư vấn tận tâm, giao toàn quốc tại Dolphin House.",
+    bottomHtml: `
+    <section class="listing-bottom-guide tinymce">
+      <h2>Cẩm nang chọn và dùng nồi gang tráng men</h2>
+      <p>Nếu bạn đang phân vân cỡ nồi phù hợp bếp từ hoặc muốn tìm hiểu kỹ hơn về chất liệu gang tráng men trước khi chọn mẫu, hãy tham khảo các bài viết chi tiết từ Dolphin House:</p>
+      <ul>
+        <li><a href="/cach-chon-noi-gang-trang-men-dung-bep-tu/">Cách chọn nồi gang tráng men dùng bếp từ: 5 điểm chính cần lưu ý</a> — chọn đường kính đáy khớp vòng từ, mặt đáy phẳng, màu lòng men và cách tăng nhiệt bền men.</li>
+        <li><a href="/tai-sao-noi-gang-trang-men-duoc-tin-dung/">Vì sao nồi gang tráng men được nhiều người tin dùng?</a> — tổng hợp các loại nồi gang tráng men phổ biến và 6 tiêu chí tạo nên giá trị sử dụng lâu dài.</li>
+        <li><a href="/noi-gang-la-gi/">Nồi gang là gì? Phân biệt nồi gang thô và nồi gang tráng men</a> — bản chất hợp kim gang đúc và ưu nhược điểm từng dòng.</li>
+        <li><a href="/noi-gang-nau-mon-gi-ngon/">Nồi gang nấu món gì ngon?</a> — gợi ý các món kho, hầm, súp và áp chảo tận dụng tối đa khả năng giữ nhiệt sâu.</li>
+        <li>Tìm hiểu hai thương hiệu nồi gang đang phân phối: <a href="/hang-moos/">Hãng Moos của nước nào?</a> và <a href="/hang-gkoch/">Hãng GKÖCH của nước nào?</a></li>
+      </ul>
+    </section>`,
+  },
+};
+
+const BRAND_SEO = {
+  moos: {
+    pageTitle: "Nồi gang tráng men Moos chính hãng | Dolphin House",
+    metaDescription:
+      "Nồi gang tráng men Moos chính hãng tại Dolphin House: đủ cỡ 16cm đến 26cm (Atiso, Quả bí, Cà chua, Marmite, ND142, ND143) dùng bếp từ, bảo hành đầy đủ.",
+    introHtml: `
+    <div class="listing-description">
+      <p><strong>Moos</strong> nổi bật với dòng nồi gang đúc nguyên khối tráng men sứ dùng mọi loại bếp kể cả bếp từ và lò nướng, đa dạng từ các mẫu mini tạo hình bày bàn ăn (búp atiso, quả bí, quả cà chua) đến nồi tròn ND143/ND142 và dáng Marmite lòng bầu sâu. <a href="/hang-moos/">Tìm hiểu chi tiết về hãng Moos →</a></p>
+    </div>`,
+    bottomHtml: `
+    <section class="listing-bottom-guide tinymce">
+      <h2>Bảng chọn nhanh 6 mẫu nồi gang tráng men Moos</h2>
+      <p>Mọi mẫu nồi gang tráng men Moos tại Dolphin House đều dùng được trên bếp từ, bếp gas, bếp hồng ngoại và lò nướng. Bảng dưới giúp bạn đối chiếu nhanh đường kính, dung tích và nhu cầu nấu theo số người ăn:</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Mẫu nồi gang Moos</th>
+              <th>Đường kính &amp; dung tích</th>
+              <th>Điểm nổi bật</th>
+              <th>Khẩu phần phù hợp</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><a href="/san-pham/noi-gang-atiso-mini-moos-by-fine-16cm/">Búp atiso Moos ND60 16cm</a></td>
+              <td>16cm (mini)</td>
+              <td>Tạo hình cánh atiso 3D, núm vàng đồng, 2 màu Đỏ mận &amp; Xanh lá</td>
+              <td>1–2 người (kho quẹt, cháo, cá kho mẻ nhỏ)</td>
+            </tr>
+            <tr>
+              <td><a href="/san-pham/noi-gang-bi-moos-mini-16cm/">Quả bí Moos CIPP-16 16cm</a></td>
+              <td>16cm · 1 lít (sâu 7cm)</td>
+              <td>Tạo hình quả bí ngô, 4 màu Đỏ mận, Đỏ tươi, Xanh lá, Trắng</td>
+              <td>1–2 người (chiên ngập dầu gọn, kho, hầm mini)</td>
+            </tr>
+            <tr>
+              <td><a href="/san-pham/noi-gang-moos-nd143-20cm/">Nồi tròn Moos ND143 20cm</a></td>
+              <td>20cm</td>
+              <td>Dáng tròn cổ điển bản Limited, núm vàng đồng, 3 màu Đỏ đô, Xanh rêu, Hồng baby</td>
+              <td>2–4 người (nấu cơm, kho mặn, canh hằng ngày)</td>
+            </tr>
+            <tr>
+              <td><a href="/san-pham/noi-gang-marmite-moos-20cm-26cm/">Dáng Marmite Moos ND101 / ND141</a></td>
+              <td>20cm (2L) &amp; 26cm (4L)</td>
+              <td>Thân thố bầu không góc đáy, lòng men đen mờ dễ khuấy súp, cháo, lẩu</td>
+              <td>2–3 người (20cm) hoặc 4–6 người (26cm)</td>
+            </tr>
+            <tr>
+              <td><a href="/san-pham/noi-gang-ca-chua-moos/">Quả cà chua Moos 21cm</a></td>
+              <td>Lòng 21cm (phủ bì ~27cm) · 3,2 lít</td>
+              <td>Tạo hình quả cà chua đỏ bóng nổi bật trên bàn ăn, nắp kín giữ ẩm</td>
+              <td>3–5 người (bò sốt vang, súp cà chua, hầm)</td>
+            </tr>
+            <tr>
+              <td><a href="/san-pham/noi-gang-moos-nd142-24cm-limited/">Nồi tròn Moos ND142 24cm</a></td>
+              <td>24cm · 3,7 lít</td>
+              <td>Nắp đúc gai tự tưới ẩm, nặng xấp xỉ 4kg, 4 màu Đỏ đô, Mận, Hồng baby, Trắng kem</td>
+              <td>4–6 người (hầm gà vịt, kho thịt trứng, nồi lẩu gia đình)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Ngoài 6 dòng nồi gang tráng men chủ lực, Moos còn có <a href="/san-pham/set-18-doi-dua-soi-thuy-tinh-hoang-gia-moos-duc/">set 18 đôi đũa sợi thủy tinh hoàng gia</a> đồng bộ cho bàn ăn gia đình.</p>
+      <h2>Bài viết nên đọc trước khi chọn nồi gang Moos</h2>
+      <ul>
+        <li><a href="/hang-moos/">Hãng Moos của nước nào? Đánh giá tổng quan các dòng nồi gang Moos</a></li>
+        <li><a href="/cach-chon-noi-gang-trang-men-dung-bep-tu/">Cách chọn nồi gang tráng men dùng bếp từ: 5 điểm chính cần lưu ý</a></li>
+        <li><a href="/tai-sao-noi-gang-trang-men-duoc-tin-dung/">Vì sao nồi gang tráng men được nhiều người tin dùng?</a></li>
+        <li><a href="/noi-gang-nau-mon-gi-ngon/">Nồi gang nấu món gì ngon?</a> · <a href="/danh-muc/do-dung-nha-bep/noi-gang-trang-men/">Xem tất cả nồi gang tráng men (Moos &amp; GKÖCH)</a></li>
+      </ul>
+    </section>`,
+  },
+};
+
 function buildCategories() {
   for (const cat of CATEGORIES) {
     const products = productsForCategory(cat.slug);
     const meta = CATEGORY_META[cat.slug] || {};
+    const seo = CATEGORY_SEO[cat.slug] || {};
     const parent = cat.parent !== 0 ? CATEGORIES.find((c) => c.id === cat.parent) : null;
     buildListing({
       basePath: categoryUrl(cat, CATEGORIES),
       title: cat.name,
+      pageTitle: seo.pageTitle,
+      metaDescriptionOverride: seo.metaDescription,
       description: meta.description || null,
       banner: meta.banner || null,
       activePath: "/danh-muc/",
@@ -615,6 +734,7 @@ function buildCategories() {
       breadcrumbHref: parent ? categoryUrl(parent, CATEGORIES) : undefined,
       breadcrumbHrefLabel: parent ? parent.name : undefined,
       embedJsonId: "listing-data",
+      bottomHtml: seo.bottomHtml || "",
     });
   }
 }
@@ -638,12 +758,17 @@ function buildBrands() {
   for (const brand of getBrands()) {
     const products = productsForBrand(brand.name);
     const guide = brandGuidePost(brand);
+    const seo = BRAND_SEO[brand.slug] || {};
     const indexable = products.length >= BRAND_MIN_PRODUCTS || !!guide;
+    const defaultIntro = guide ? `<p class="listing-guide-link"><a class="link-arrow" href="/${guide.slug}/">Tìm hiểu về hãng ${brand.name} →</a></p>` : "";
     buildListing({
       robots: indexable ? undefined : "noindex, follow",
-      introHtml: guide ? `<p class="listing-guide-link"><a class="link-arrow" href="/${guide.slug}/">Tìm hiểu về hãng ${brand.name} →</a></p>` : "",
+      introHtml: seo.introHtml || defaultIntro,
+      bottomHtml: seo.bottomHtml || "",
       basePath: `/thuong-hieu/${brand.slug}/`,
       title: brand.name,
+      pageTitle: seo.pageTitle,
+      metaDescriptionOverride: seo.metaDescription,
       activePath: "/thuong-hieu/",
       products,
       breadcrumbCurrent: brand.name,

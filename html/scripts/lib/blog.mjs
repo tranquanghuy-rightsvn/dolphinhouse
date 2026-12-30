@@ -4,7 +4,7 @@
 import { readFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { page, absUrl, stripHtml, truncate, breadcrumbLd, formatVnd, faqLd, faqSectionHtml, metaDescription, seoTitle, stripEmojiInHeadings } from "./partials.mjs";
+import { page, absUrl, stripHtml, truncate, breadcrumbLd, brandSlug, formatVnd, faqLd, faqSectionHtml, metaDescription, seoTitle, stripEmojiInHeadings } from "./partials.mjs";
 import { loadCms } from "./cms-data.mjs";
 import { smartHead } from "./smart.mjs";
 import { sizeAttrs, addImageSizes } from "./image-size.mjs";
@@ -283,9 +283,18 @@ function taxonomyArchive(write, categories, { basePath, kicker, name, breadcrumb
 // A tag with one or two posts is a near-duplicate of those posts and competes
 // with them for the same query, so it stays crawlable but unindexed — and out
 // of the sitemap (audit T2). Decided per build from the live post count.
+// Tags that collide with a product category, product brand, or blog category
+// slug (e.g. /tag/noi-gang-trang-men/ vs /danh-muc/.../noi-gang-trang-men/,
+// /tag/gkoch/ vs /thuong-hieu/gkoch/) also stay noindex so archive pages never
+// cannibalize commercial landing pages.
 const TAG_MIN_POSTS = 3;
+const NOINDEX_TAG_SLUGS = new Set(["noi-gang", "kinh-nghiem-dung-noi-gang"]);
 
 export function buildBlogTaxonomies(write, categories) {
+  const productCategorySlugs = new Set(categories.map((c) => c.slug));
+  const productBrandSlugs = new Set(PRODUCTS.flatMap((p) => (p.brand_names || []).map(brandSlug)));
+  const blogCategorySlugs = new Set(BLOG_CATEGORIES_WIDGET.map((c) => c.slug));
+
   for (const cat of BLOG_CATEGORIES_WIDGET) {
     const posts = BLOG_POSTS.filter((p) => (p.categories || []).includes(cat.slug));
     taxonomyArchive(write, categories, {
@@ -299,6 +308,11 @@ export function buildBlogTaxonomies(write, categories) {
   }
   for (const tag of BLOG_TAGS_WIDGET) {
     const posts = BLOG_POSTS.filter((p) => (p.tags || []).includes(tag.slug));
+    const collides =
+      productCategorySlugs.has(tag.slug) ||
+      productBrandSlugs.has(tag.slug) ||
+      blogCategorySlugs.has(tag.slug) ||
+      NOINDEX_TAG_SLUGS.has(tag.slug);
     taxonomyArchive(write, categories, {
       basePath: `tag/${tag.slug}/`,
       kicker: "TỪ KHÓA",
@@ -306,7 +320,7 @@ export function buildBlogTaxonomies(write, categories) {
       breadcrumbLabel: `Từ khóa: ${tag.name}`,
       description: `Tổng hợp ${tag.count} bài viết về ${tag.name.toLowerCase()} trên blog Dolphin House.`,
       posts,
-      robots: posts.length >= TAG_MIN_POSTS ? undefined : "noindex, follow",
+      robots: posts.length >= TAG_MIN_POSTS && !collides ? undefined : "noindex, follow",
     });
   }
 }
