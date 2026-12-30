@@ -1,5 +1,30 @@
 [
   {
+    "id": 3026,
+    "name": "Bánh Quy Bơ Caramel Rioba Đức Hộp 1,2kg",
+    "slug": "banh-quy-bo-caramel-rioba-duc-hop-1-2kg",
+    "sku": "TP30",
+    "brand_names": [
+      "Rioba"
+    ],
+    "categories": [
+      {
+        "id": 174,
+        "name": "Sản phẩm bán chạy mùa Tết",
+        "slug": "san-pham-ban-chay-mua-tet"
+      }
+    ],
+    "prices": {
+      "price": "550000",
+      "regular_price": "550000"
+    },
+    "on_sale": false,
+    "image": "/assets/images/products/banh-quy-bo-caramel-rioba-duc-hop-1-2kg/01.jpg",
+    "sizes": [],
+    "in_stock": true,
+    "updated_at": "2026-12-30T08:34:19.020Z"
+  },
+  {
     "id": 3025,
     "name": "Kẹo Kem Dừa Hạnh Nhân Ferrero Raffaello Hộp 150g",
     "slug": "keo-kem-dua-hanh-nhan-ferrero-raffaello-hop-150g",
