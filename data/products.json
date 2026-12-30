@@ -1,5 +1,41 @@
 [
   {
+    "id": 3035,
+    "name": "Set Quà Tết Tây Ban Nha España Classic 5 Món Kèm Vang",
+    "slug": "set-qua-tet-tay-ban-nha-espana-classic-5-mon",
+    "sku": "TP109-TP112",
+    "brand_names": [
+      "España"
+    ],
+    "categories": [
+      {
+        "id": 174,
+        "name": "Sản phẩm bán chạy mùa Tết",
+        "slug": "san-pham-ban-chay-mua-tet"
+      }
+    ],
+    "prices": {
+      "price": "2790000",
+      "regular_price": "2790000"
+    },
+    "on_sale": false,
+    "image": "/assets/images/products/set-qua-tet-tay-ban-nha-espana-classic-5-mon/01.jpg",
+    "sizes": [
+      {
+        "name": "Curado 5 EC03 lợn trắng (TP109)",
+        "price": "2790000",
+        "regular_price": "2790000"
+      },
+      {
+        "name": "Ibérico 5 EC04 lợn đen (TP112)",
+        "price": "3890000",
+        "regular_price": "3890000"
+      }
+    ],
+    "in_stock": true,
+    "updated_at": "2026-12-30T08:43:42.446Z"
+  },
+  {
     "id": 3034,
     "name": "Set Quà Tết Tây Ban Nha España Luxury 7 Món Hộp Da",
     "slug": "set-qua-tet-tay-ban-nha-espana-luxury-7-mon-hop-da",
