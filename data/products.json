@@ -1,5 +1,41 @@
 [
   {
+    "id": 3034,
+    "name": "Set Quà Tết Tây Ban Nha España Luxury 7 Món Hộp Da",
+    "slug": "set-qua-tet-tay-ban-nha-espana-luxury-7-mon-hop-da",
+    "sku": "TP91-TP92",
+    "brand_names": [
+      "España"
+    ],
+    "categories": [
+      {
+        "id": 174,
+        "name": "Sản phẩm bán chạy mùa Tết",
+        "slug": "san-pham-ban-chay-mua-tet"
+      }
+    ],
+    "prices": {
+      "price": "4950000",
+      "regular_price": "4950000"
+    },
+    "on_sale": false,
+    "image": "/assets/images/products/set-qua-tet-tay-ban-nha-espana-luxury-7-mon-hop-da/01.jpg",
+    "sizes": [
+      {
+        "name": "Curado EL01 hộp da đỏ đô (TP91)",
+        "price": "4950000",
+        "regular_price": "4950000"
+      },
+      {
+        "name": "Ibérico EL02 hộp da xanh rêu (TP92)",
+        "price": "6150000",
+        "regular_price": "6150000"
+      }
+    ],
+    "in_stock": true,
+    "updated_at": "2026-12-30T08:43:04.267Z"
+  },
+  {
     "id": 3033,
     "name": "Salami Tây Ban Nha España Salchichón de Toledo 260g",
     "slug": "salami-tay-ban-nha-espana-salchichon-de-toledo-260g",
