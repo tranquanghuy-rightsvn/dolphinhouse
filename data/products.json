@@ -1,5 +1,41 @@
 [
   {
+    "id": 3037,
+    "name": "Set Quà Tết Đùi Heo Muối España Premium Hộp Gỗ Óc Chó",
+    "slug": "set-qua-tet-dui-heo-muoi-espana-premium-hop-go-oc-cho",
+    "sku": "TP110-TP111",
+    "brand_names": [
+      "España"
+    ],
+    "categories": [
+      {
+        "id": 174,
+        "name": "Sản phẩm bán chạy mùa Tết",
+        "slug": "san-pham-ban-chay-mua-tet"
+      }
+    ],
+    "prices": {
+      "price": "3290000",
+      "regular_price": "3290000"
+    },
+    "on_sale": false,
+    "image": "/assets/images/products/set-qua-tet-dui-heo-muoi-espana-premium-hop-go-oc-cho/01.jpg",
+    "sizes": [
+      {
+        "name": "Curado EP01 lợn trắng (TP110)",
+        "price": "3290000",
+        "regular_price": "3290000"
+      },
+      {
+        "name": "Ibérico EP02 lợn đen (TP111)",
+        "price": "4290000",
+        "regular_price": "4290000"
+      }
+    ],
+    "in_stock": true,
+    "updated_at": "2026-12-30T08:44:56.397Z"
+  },
+  {
     "id": 3036,
     "name": "Set Quà Tết Tây Ban Nha España Classic 3 Món Hộp Gỗ",
     "slug": "set-qua-tet-tay-ban-nha-espana-classic-3-mon-hop-go",
